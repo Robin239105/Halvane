@@ -1,0 +1,1515 @@
+{
+  "products": [
+    {
+      "slug": "satin-slip-dress",
+      "images": [
+        {
+          "file": "/images/products/satin-slip-dress-ivory-1.webp",
+          "alt": "Satin slip dress in ivory, photo 1",
+          "color": "Ivory",
+          "source": "https://www.pexels.com/photo/20364784/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-ivory-2.webp",
+          "alt": "Satin slip dress in ivory, photo 2",
+          "color": "Ivory",
+          "source": "https://www.pexels.com/photo/20364786/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-ivory-3.webp",
+          "alt": "Satin slip dress in ivory, photo 3",
+          "color": "Ivory",
+          "source": "https://www.pexels.com/photo/20364773/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-ivory-4.webp",
+          "alt": "Satin slip dress in ivory, photo 4",
+          "color": "Ivory",
+          "source": "https://www.pexels.com/photo/20364783/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-mint-1.webp",
+          "alt": "Satin slip dress in mint, photo 1",
+          "color": "Mint",
+          "source": "https://www.pexels.com/photo/20356201/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-mint-2.webp",
+          "alt": "Satin slip dress in mint, photo 2",
+          "color": "Mint",
+          "source": "https://www.pexels.com/photo/20356215/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-mint-3.webp",
+          "alt": "Satin slip dress in mint, photo 3",
+          "color": "Mint",
+          "source": "https://www.pexels.com/photo/20356197/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-mint-4.webp",
+          "alt": "Satin slip dress in mint, photo 4",
+          "color": "Mint",
+          "source": "https://www.pexels.com/photo/20356200/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-lilac-1.webp",
+          "alt": "Satin slip dress in lilac, photo 1",
+          "color": "Lilac",
+          "source": "https://www.pexels.com/photo/20364791/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-lilac-2.webp",
+          "alt": "Satin slip dress in lilac, photo 2",
+          "color": "Lilac",
+          "source": "https://www.pexels.com/photo/20364793/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-lilac-3.webp",
+          "alt": "Satin slip dress in lilac, photo 3",
+          "color": "Lilac",
+          "source": "https://www.pexels.com/photo/20364790/",
+          "photographer": "SensorySoft"
+        },
+        {
+          "file": "/images/products/satin-slip-dress-lilac-4.webp",
+          "alt": "Satin slip dress in lilac, photo 4",
+          "color": "Lilac",
+          "source": "https://www.pexels.com/photo/20364795/",
+          "photographer": "SensorySoft"
+        }
+      ]
+    },
+    {
+      "slug": "slouch-sweat-set",
+      "images": [
+        {
+          "file": "/images/products/slouch-sweat-set-grey-marl-1.webp",
+          "alt": "Slouch sweat set in grey marl, photo 1",
+          "color": "Grey marl",
+          "source": "https://unsplash.com/photos/E919VUQst4A",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-grey-marl-2.webp",
+          "alt": "Slouch sweat set in grey marl, photo 2",
+          "color": "Grey marl",
+          "source": "https://unsplash.com/photos/1m47HpVGtrw",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-bubblegum-pink-1.webp",
+          "alt": "Slouch sweat set in bubblegum pink, photo 1",
+          "color": "Bubblegum pink",
+          "source": "https://unsplash.com/photos/-wFeDijKGxw",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-bubblegum-pink-2.webp",
+          "alt": "Slouch sweat set in bubblegum pink, photo 2",
+          "color": "Bubblegum pink",
+          "source": "https://unsplash.com/photos/i_IiXCSRgFk",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-burgundy-1.webp",
+          "alt": "Slouch sweat set in burgundy, photo 1",
+          "color": "Burgundy",
+          "source": "https://unsplash.com/photos/LivNHwF5ORg",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-burgundy-2.webp",
+          "alt": "Slouch sweat set in burgundy, photo 2",
+          "color": "Burgundy",
+          "source": "https://unsplash.com/photos/MfA1tJ0rC0E",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-espresso-1.webp",
+          "alt": "Slouch sweat set in espresso, photo 1",
+          "color": "Espresso",
+          "source": "https://unsplash.com/photos/rU-GbgwPBXs",
+          "photographer": "olaszkolda"
+        },
+        {
+          "file": "/images/products/slouch-sweat-set-espresso-2.webp",
+          "alt": "Slouch sweat set in espresso, photo 2",
+          "color": "Espresso",
+          "source": "https://unsplash.com/photos/ZDBBhiDPEFA",
+          "photographer": "olaszkolda"
+        }
+      ]
+    },
+    {
+      "slug": "frill-trim-set",
+      "images": [
+        {
+          "file": "/images/products/frill-trim-set-orchid-1.webp",
+          "alt": "Frill trim top and trousers in orchid, photo 1",
+          "color": "Orchid",
+          "source": "https://unsplash.com/photos/8ztSkq5YMCg",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-orchid-2.webp",
+          "alt": "Frill trim top and trousers in orchid, photo 2",
+          "color": "Orchid",
+          "source": "https://unsplash.com/photos/OZD8LweOvJ0",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-orchid-3.webp",
+          "alt": "Frill trim top and trousers in orchid, photo 3",
+          "color": "Orchid",
+          "source": "https://unsplash.com/photos/WYdh0tp0QVI",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-orchid-4.webp",
+          "alt": "Frill trim top and trousers in orchid, photo 4",
+          "color": "Orchid",
+          "source": "https://unsplash.com/photos/jUvTOglnCa0",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-black-1.webp",
+          "alt": "Frill trim top and trousers in black, photo 1",
+          "color": "Black",
+          "source": "https://unsplash.com/photos/Ug5zw5ZNlTE",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-black-2.webp",
+          "alt": "Frill trim top and trousers in black, photo 2",
+          "color": "Black",
+          "source": "https://unsplash.com/photos/_XT-2LQjgAA",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/frill-trim-set-black-3.webp",
+          "alt": "Frill trim top and trousers in black, photo 3",
+          "color": "Black",
+          "source": "https://unsplash.com/photos/RVPv3d-sOwM",
+          "photographer": "imanaindia"
+        }
+      ]
+    },
+    {
+      "slug": "printed-shirt-set",
+      "images": [
+        {
+          "file": "/images/products/printed-shirt-set-coral-bloom-1.webp",
+          "alt": "Printed shirt and trousers in coral bloom, photo 1",
+          "color": "Coral bloom",
+          "source": "https://unsplash.com/photos/QvEQjkU7o6c",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-coral-bloom-2.webp",
+          "alt": "Printed shirt and trousers in coral bloom, photo 2",
+          "color": "Coral bloom",
+          "source": "https://unsplash.com/photos/bWtrCGeuhiU",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-coral-bloom-3.webp",
+          "alt": "Printed shirt and trousers in coral bloom, photo 3",
+          "color": "Coral bloom",
+          "source": "https://unsplash.com/photos/RwZImEq7xbs",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-black-and-sand-1.webp",
+          "alt": "Printed shirt and trousers in black and sand, photo 1",
+          "color": "Black and sand",
+          "source": "https://unsplash.com/photos/y75lyZETG-I",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-black-and-sand-2.webp",
+          "alt": "Printed shirt and trousers in black and sand, photo 2",
+          "color": "Black and sand",
+          "source": "https://unsplash.com/photos/rLy4NFF0myA",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-black-and-sand-3.webp",
+          "alt": "Printed shirt and trousers in black and sand, photo 3",
+          "color": "Black and sand",
+          "source": "https://unsplash.com/photos/WR6nJZT54cM",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-lime-ikat-1.webp",
+          "alt": "Printed shirt and trousers in lime ikat, photo 1",
+          "color": "Lime ikat",
+          "source": "https://unsplash.com/photos/L-V_KiReGPI",
+          "photographer": "imanaindia"
+        },
+        {
+          "file": "/images/products/printed-shirt-set-lime-ikat-2.webp",
+          "alt": "Printed shirt and trousers in lime ikat, photo 2",
+          "color": "Lime ikat",
+          "source": "https://unsplash.com/photos/O32r-ZUcOsQ",
+          "photographer": "imanaindia"
+        }
+      ]
+    },
+    {
+      "slug": "strappy-stiletto-sandals",
+      "images": [
+        {
+          "file": "/images/products/strappy-stiletto-sandals-black-1.webp",
+          "alt": "Three strap stilettos in black, photo 1",
+          "color": "Black",
+          "source": "https://unsplash.com/photos/9x91x_fbP80",
+          "photographer": "Engin Akyurt"
+        },
+        {
+          "file": "/images/products/strappy-stiletto-sandals-black-2.webp",
+          "alt": "Three strap stilettos in black, photo 2",
+          "color": "Black",
+          "source": "https://unsplash.com/photos/aTNcFxR3M10",
+          "photographer": "Engin Akyurt"
+        },
+        {
+          "file": "/images/products/strappy-stiletto-sandals-gold-1.webp",
+          "alt": "Three strap stilettos in gold, photo 1",
+          "color": "Gold",
+          "source": "https://unsplash.com/photos/U2Tt8qDA2q8",
+          "photographer": "Engin Akyurt"
+        },
+        {
+          "file": "/images/products/strappy-stiletto-sandals-gold-2.webp",
+          "alt": "Three strap stilettos in gold, photo 2",
+          "color": "Gold",
+          "source": "https://unsplash.com/photos/6U0O5Vtqw0s",
+          "photographer": "Engin Akyurt"
+        },
+        {
+          "file": "/images/products/strappy-stiletto-sandals-silver-1.webp",
+          "alt": "Three strap stilettos in silver, photo 1",
+          "color": "Silver",
+          "source": "https://unsplash.com/photos/RBvTAH3msE4",
+          "photographer": "Engin Akyurt"
+        },
+        {
+          "file": "/images/products/strappy-stiletto-sandals-silver-2.webp",
+          "alt": "Three strap stilettos in silver, photo 2",
+          "color": "Silver",
+          "source": "https://unsplash.com/photos/II0C5gsfxlc",
+          "photographer": "Engin Akyurt"
+        }
+      ]
+    },
+    {
+      "slug": "heavy-pullover-hoodie",
+      "images": [
+        {
+          "file": "/images/products/heavy-pullover-hoodie-cream-1.webp",
+          "alt": "Heavy pullover hoodie in cream, photo 1",
+          "color": "Cream",
+          "source": "https://www.pexels.com/photo/6311623/",
+          "photographer": "Gabby K"
+        },
+        {
+          "file": "/images/products/heavy-pullover-hoodie-cream-2.webp",
+          "alt": "Heavy pullover hoodie in cream, photo 2",
+          "color": "Cream",
+          "source": "https://www.pexels.com/photo/6311478/",
+          "photographer": "Gabby K"
+        },
+        {
+          "file": "/images/products/heavy-pullover-hoodie-cream-3.webp",
+          "alt": "Heavy pullover hoodie in cream, photo 3",
+          "color": "Cream",
+          "source": "https://www.pexels.com/photo/6311687/",
+          "photographer": "Gabby K"
+        },
+        {
+          "file": "/images/products/heavy-pullover-hoodie-black-1.webp",
+          "alt": "Heavy pullover hoodie in black, photo 1",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/6311477/",
+          "photographer": "Gabby K"
+        },
+        {
+          "file": "/images/products/heavy-pullover-hoodie-black-2.webp",
+          "alt": "Heavy pullover hoodie in black, photo 2",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/6310998/",
+          "photographer": "Gabby K"
+        },
+        {
+          "file": "/images/products/heavy-pullover-hoodie-black-3.webp",
+          "alt": "Heavy pullover hoodie in black, photo 3",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/6311478/",
+          "photographer": "Gabby K"
+        }
+      ]
+    },
+    {
+      "slug": "boxy-heavy-tee",
+      "images": [
+        {
+          "file": "/images/products/boxy-heavy-tee-washed-rose-1.webp",
+          "alt": "Boxy heavy tee in washed rose, photo 1",
+          "color": "Washed rose",
+          "source": "https://www.pexels.com/photo/9558702/",
+          "photographer": "MART PRODUCTION"
+        },
+        {
+          "file": "/images/products/boxy-heavy-tee-washed-rose-2.webp",
+          "alt": "Boxy heavy tee in washed rose, photo 2",
+          "color": "Washed rose",
+          "source": "https://www.pexels.com/photo/9558771/",
+          "photographer": "MART PRODUCTION"
+        },
+        {
+          "file": "/images/products/boxy-heavy-tee-washed-rose-3.webp",
+          "alt": "Boxy heavy tee in washed rose, photo 3",
+          "color": "Washed rose",
+          "source": "https://www.pexels.com/photo/9558265/",
+          "photographer": "MART PRODUCTION"
+        },
+        {
+          "file": "/images/products/boxy-heavy-tee-black-1.webp",
+          "alt": "Boxy heavy tee in black, photo 1",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/9558581/",
+          "photographer": "MART PRODUCTION"
+        },
+        {
+          "file": "/images/products/boxy-heavy-tee-black-2.webp",
+          "alt": "Boxy heavy tee in black, photo 2",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/9558577/",
+          "photographer": "MART PRODUCTION"
+        },
+        {
+          "file": "/images/products/boxy-heavy-tee-black-3.webp",
+          "alt": "Boxy heavy tee in black, photo 3",
+          "color": "Black",
+          "source": "https://www.pexels.com/photo/9558599/",
+          "photographer": "MART PRODUCTION"
+        }
+      ]
+    },
+    {
+      "slug": "scallop-neck-maxi-dress",
+      "category": "dresses",
+      "gender": "women",
+      "suggestedName": "Scallop-neck maxi dress",
+      "colorName": "Scarlet",
+      "colorHex": "#d10231",
+      "garment": "Sleeveless maxi dress with wide shoulder straps, a pointed scalloped neckline, a fitted bodice with a waist seam and a gathered A-line skirt falling to the ankle. Plain scarlet woven fabric with a smooth matte finish; no closure is visible from the front.",
+      "images": [
+        {
+          "file": "/images/products/scallop-neck-maxi-dress-1.webp",
+          "alt": "Woman in a scarlet scallop-neck maxi dress standing barefoot against a pale studio backdrop",
+          "source": "https://unsplash.com/photos/woman-in-red-sleeveless-dress-wpfD7DaMUv8",
+          "photographer": "Rachel Salles"
+        },
+        {
+          "file": "/images/products/scallop-neck-maxi-dress-2.webp",
+          "alt": "Full-length front view of the scarlet maxi dress with one hand raised to the hair",
+          "source": "https://unsplash.com/photos/woman-in-red-dress-on-white-PxlWsxtuR4U",
+          "photographer": "Rachel Salles"
+        },
+        {
+          "file": "/images/products/scallop-neck-maxi-dress-3.webp",
+          "alt": "Close view of the scalloped neckline, wide straps and waist seam of the scarlet dress",
+          "source": "https://unsplash.com/photos/woman-in-red-dress-with-gold-jewelry-Lhak8F6Bwoc",
+          "photographer": "Rachel Salles"
+        },
+        {
+          "file": "/images/products/scallop-neck-maxi-dress-4.webp",
+          "alt": "Scarlet maxi dress seen full length at a slight angle with the head turned aside",
+          "source": "https://unsplash.com/photos/woman-in-long-red-dress-0nMD90qrZII",
+          "photographer": "Rachel Salles"
+        }
+      ]
+    },
+    {
+      "slug": "spot-print-slip-dress",
+      "category": "dresses",
+      "gender": "women",
+      "suggestedName": "Spot-print halter midi dress",
+      "colorName": "White with blush and gold spots",
+      "colorHex": "#f1f1f1",
+      "garment": "Sleeveless straight-cut midi dress with a high square halter neckline, thin straps and a racer-style button-back panel. White fabric with an all-over blush and gold spot print, opaque to the thigh with a sheer lower panel and a side slit.",
+      "images": [
+        {
+          "file": "/images/products/spot-print-slip-dress-1.webp",
+          "alt": "Woman in a white spot-print halter midi dress with a sheer hem panel and side slit",
+          "source": "https://unsplash.com/photos/woman-in-white-and-pink-polka-dots-sleeveless-dress-EzOukJRmjP4",
+          "photographer": "nikhil uttam"
+        },
+        {
+          "file": "/images/products/spot-print-slip-dress-2.webp",
+          "alt": "Back view of the spot-print dress showing the buttoned racer back and thin straps",
+          "source": "https://unsplash.com/photos/woman-in-white-and-black-polka-dot-tank-dress-oXLydG7HRuE",
+          "photographer": "nikhil uttam"
+        },
+        {
+          "file": "/images/products/spot-print-slip-dress-3.webp",
+          "alt": "Side view of the spot-print midi dress showing the open back and sheer hem",
+          "source": "https://unsplash.com/photos/woman-in-white-and-pink-polka-dots-sleeveless-dress-19ybklXJjJM",
+          "photographer": "nikhil uttam"
+        },
+        {
+          "file": "/images/products/spot-print-slip-dress-4.webp",
+          "alt": "Close view of the square halter neckline and blush and gold spots",
+          "source": "https://unsplash.com/photos/woman-in-white-and-green-polka-dot-spaghetti-strap-dress-z0Wx1LZxTxE",
+          "photographer": "nikhil uttam"
+        }
+      ]
+    },
+    {
+      "slug": "tie-shoulder-tiered-mini-dress",
+      "category": "dresses",
+      "gender": "women",
+      "suggestedName": "Tie-shoulder tiered mini dress",
+      "colorName": "Chocolate",
+      "colorHex": "#633925",
+      "garment": "Sleeveless mini dress with a deep V-neck, self-tie bow straps, a smocked elasticated waist and a tiered skirt with ruffled seams. Plain chocolate-brown lightweight woven fabric with a slightly crinkled texture; the hem ends above the knee.",
+      "images": [
+        {
+          "file": "/images/products/tie-shoulder-tiered-mini-dress-1.webp",
+          "alt": "Woman holding out the skirt of a chocolate tiered mini dress with tie shoulders",
+          "source": "https://unsplash.com/photos/woman-in-brown-tiered-dress-posing-on-white-background-BWzbX5JGe48",
+          "photographer": "Alexis Maxell"
+        },
+        {
+          "file": "/images/products/tie-shoulder-tiered-mini-dress-2.webp",
+          "alt": "Three-quarter view of the chocolate dress showing the V-neck, smocked waist and ruffled tiers",
+          "source": "https://unsplash.com/photos/a-woman-in-a-brown-tiered-dress-with-shoulder-ties-WHWiTjVN_Jw",
+          "photographer": "Alexis Maxell"
+        },
+        {
+          "file": "/images/products/tie-shoulder-tiered-mini-dress-3.webp",
+          "alt": "Side view of the chocolate mini dress with bow-tied shoulder and tiered skirt",
+          "source": "https://unsplash.com/photos/a-woman-wearing-a-brown-tiered-ruffle-dress-pYv7sR-PYLo",
+          "photographer": "Alexis Maxell"
+        }
+      ]
+    },
+    {
+      "slug": "draped-satin-shirt-dress",
+      "category": "dresses",
+      "gender": "women",
+      "suggestedName": "Draped satin shirt dress",
+      "colorName": "Espresso",
+      "colorHex": "#37211d",
+      "garment": "Long-sleeved dress with a shirt collar, an open V-neckline, a gathered twist at the front and soft drape falling from the bust into an asymmetric above-knee hem. Plain dark espresso satin-look fabric with full sleeves and buttoned cuffs.",
+      "images": [
+        {
+          "file": "/images/products/draped-satin-shirt-dress-1.webp",
+          "alt": "Woman in an espresso draped satin shirt dress holding a woven bucket bag",
+          "source": "https://unsplash.com/photos/woman-in-a-stylish-brown-ruched-dress-with-accessories-3MOCBtMkOOs",
+          "photographer": "GLOBALDSIO IT SOLUTION"
+        },
+        {
+          "file": "/images/products/draped-satin-shirt-dress-2.webp",
+          "alt": "Espresso satin dress in movement, showing the front drape and asymmetric hem",
+          "source": "https://unsplash.com/photos/woman-in-a-brown-satin-dress-holding-a-straw-bag-J35muhi0am4",
+          "photographer": "GLOBALDSIO IT SOLUTION"
+        },
+        {
+          "file": "/images/products/draped-satin-shirt-dress-3.webp",
+          "alt": "Side view of the espresso dress showing the long sleeve and buttoned cuff",
+          "source": "https://unsplash.com/photos/a-woman-in-a-brown-dress-poses-against-draped-fabric-nriHLNh0gOo",
+          "photographer": "GLOBALDSIO IT SOLUTION"
+        },
+        {
+          "file": "/images/products/draped-satin-shirt-dress-4.webp",
+          "alt": "Close view of the collar, V-neckline and gathered front of the espresso satin dress",
+          "source": "https://unsplash.com/photos/a-woman-in-a-brown-ruched-dress-and-large-earrings-UsaDSjcDzWw",
+          "photographer": "GLOBALDSIO IT SOLUTION"
+        }
+      ]
+    },
+    {
+      "slug": "shawl-collar-white-blouse",
+      "category": "tops",
+      "gender": "women",
+      "suggestedName": "Soft-collar white blouse",
+      "colorName": "Soft white",
+      "colorHex": "#d0c7bd",
+      "garment": "Long-sleeved button-front blouse with a soft shawl-style collar, open V-neckline, buttoned cuffs and a relaxed fit ending at the hip. Plain soft-white lightweight woven fabric with a gentle drape and vertical seam shaping at the front.",
+      "images": [
+        {
+          "file": "/images/products/shawl-collar-white-blouse-1.webp",
+          "alt": "Woman seated on a stool in a soft white long-sleeved blouse and dark jeans",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-top-of-a-wooden-stool-H9IPDGJBh-Q",
+          "photographer": "Behrooz"
+        },
+        {
+          "file": "/images/products/shawl-collar-white-blouse-2.webp",
+          "alt": "Three-quarter view of the white blouse showing the soft collar and hip-length hem",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-a-stool-posing-for-a-picture-TeWfNP_K_lQ",
+          "photographer": "Behrooz"
+        },
+        {
+          "file": "/images/products/shawl-collar-white-blouse-3.webp",
+          "alt": "Front view of the white blouse worn open at the neck, showing buttons and collar",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-the-ground-with-her-legs-crossed-FO64w31Ywus",
+          "photographer": "Behrooz"
+        },
+        {
+          "file": "/images/products/shawl-collar-white-blouse-4.webp",
+          "alt": "Woman sitting on the floor in the white blouse, showing the full sleeve and cuff",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-the-floor-with-her-hand-on-her-chin-zHkNzOP3NhI",
+          "photographer": "Behrooz"
+        }
+      ]
+    },
+    {
+      "slug": "oversized-band-collar-linen-shirt",
+      "category": "tops",
+      "gender": "women",
+      "suggestedName": "Oversized band-collar linen shirt",
+      "colorName": "White",
+      "colorHex": "#eef1f6",
+      "garment": "Oversized button-front shirt with a narrow band collar, roll-tab sleeves worn at the elbow and a long curved hem reaching the upper thigh. Plain white, visibly slubbed linen-look fabric with small pale buttons.",
+      "images": [
+        {
+          "file": "/images/products/oversized-band-collar-linen-shirt-1.webp",
+          "alt": "Woman in an oversized white band-collar linen shirt with rolled sleeves against a plain wall",
+          "source": "https://unsplash.com/photos/woman-in-white-shirt-standing-against-gray-wall-EfhtWVXOhUw",
+          "photographer": "Margo Evardson"
+        },
+        {
+          "file": "/images/products/oversized-band-collar-linen-shirt-2.webp",
+          "alt": "White linen shirt worn loose, showing the long curved hem and rolled sleeves",
+          "source": "https://unsplash.com/photos/woman-in-white-shirt-on-phone-TujD-uf5SSg",
+          "photographer": "Margo Evardson"
+        },
+        {
+          "file": "/images/products/oversized-band-collar-linen-shirt-3.webp",
+          "alt": "Woman with arms crossed in the white band-collar shirt against a stone wall",
+          "source": "https://unsplash.com/photos/woman-in-white-shirt-against-stone-CVSIkbItNu4",
+          "photographer": "Margo Evardson"
+        },
+        {
+          "file": "/images/products/oversized-band-collar-linen-shirt-4.webp",
+          "alt": "Close view of the band collar, button placket and roll-tab sleeve of the white linen shirt",
+          "source": "https://unsplash.com/photos/woman-in-white-shirt-by-the-ocean-5ObmjcAoXOI",
+          "photographer": "Margo Evardson"
+        }
+      ]
+    },
+    {
+      "slug": "cropped-utility-shirt-pink",
+      "category": "tops",
+      "gender": "women",
+      "suggestedName": "Cropped pocket shirt",
+      "colorName": "Orchid pink",
+      "colorHex": "#d79fc0",
+      "garment": "Boxy cropped button-front shirt with a classic pointed collar, two flap chest pockets and wide elbow-length turned-back sleeves. Plain orchid-pink woven fabric with the texture of a cotton-linen blend, ending at the waist.",
+      "images": [
+        {
+          "file": "/images/products/cropped-utility-shirt-pink-1.webp",
+          "alt": "Smiling woman in a cropped orchid pink shirt with flap chest pockets and turned-back sleeves",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-outdoors-J5H4rvXQ1A0",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/cropped-utility-shirt-pink-2.webp",
+          "alt": "Front view of the pink cropped shirt showing collar, button placket and flap pockets",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-outdoors-RMPZYWWBgSQ",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/cropped-utility-shirt-pink-3.webp",
+          "alt": "Pink cropped shirt with arms raised, showing the boxy waist-length cut",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-and-skirt-xOxRoGGxt-4",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/cropped-utility-shirt-pink-4.webp",
+          "alt": "Woman in the pink cropped shirt beside flowering shrubs, showing pocket flaps and sleeve cuffs",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-by-oleander-drnybmRvz6E",
+          "photographer": "Zulfugar Karimov"
+        }
+      ]
+    },
+    {
+      "slug": "panelled-lace-maxi-skirt",
+      "category": "skirts",
+      "gender": "women",
+      "suggestedName": "Panelled lace maxi skirt",
+      "colorName": "Off-white",
+      "colorHex": "#d2cbc8",
+      "garment": "High-waisted, close-fitting maxi skirt with diagonal seams, a textured lace panel across the thigh and a softly flared hem above the ankle. Off-white fabric combining a fine waffle-like weave with floral lace; no closure is visible.",
+      "images": [
+        {
+          "file": "/images/products/panelled-lace-maxi-skirt-1.webp",
+          "alt": "Off-white panelled maxi skirt with a diagonal lace panel and flared hem, worn with black sandals",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-and-skirt-IuOBxebspKE",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/panelled-lace-maxi-skirt-2.webp",
+          "alt": "Side view of the off-white skirt showing the lace panel and flared hem in sunlight",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-and-skirt-B_Bu5EyXtI0",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/panelled-lace-maxi-skirt-3.webp",
+          "alt": "Off-white panelled skirt worn high on the waist with a pink shirt tucked in",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-and-skirt-0R1DLOJktWc",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/panelled-lace-maxi-skirt-4.webp",
+          "alt": "Close view of the skirt fabric showing the waffle weave, diagonal seams and lace panel",
+          "source": "https://unsplash.com/photos/woman-in-pink-shirt-and-skirt-V0CAxqlToZc",
+          "photographer": "Zulfugar Karimov"
+        }
+      ]
+    },
+    {
+      "slug": "pleated-ivory-maxi-skirt",
+      "category": "skirts",
+      "gender": "women",
+      "suggestedName": "Pleated maxi skirt",
+      "colorName": "Ivory",
+      "colorHex": "#e6ddd0",
+      "garment": "High-waisted maxi skirt with fine all-over pleats and a loose, floating shape that falls to the ankle. Plain ivory lightweight fabric that moves in the wind, slightly sheer towards the hem.",
+      "images": [
+        {
+          "file": "/images/products/pleated-ivory-maxi-skirt-1.webp",
+          "alt": "Woman by a waterfront railing in an ivory pleated maxi skirt and black top",
+          "source": "https://unsplash.com/photos/woman-in-black-top-and-white-skirt-by-the-water-6nf5xPLamY4",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/pleated-ivory-maxi-skirt-2.webp",
+          "alt": "Back view of the ivory skirt showing the fine pleats falling to the ankle",
+          "source": "https://unsplash.com/photos/woman-in-white-skirt-on-waterfront-_tjk2iJj-CY",
+          "photographer": "Zulfugar Karimov"
+        },
+        {
+          "file": "/images/products/pleated-ivory-maxi-skirt-3.webp",
+          "alt": "Ivory pleated skirt held out to one side, showing the movement of the fabric",
+          "source": "https://unsplash.com/photos/woman-in-black-top-and-white-skirt-by-water-EpVAXUaHKoM",
+          "photographer": "Zulfugar Karimov"
+        }
+      ]
+    },
+    {
+      "slug": "wrap-front-midi-skirt-brown",
+      "category": "skirts",
+      "gender": "women",
+      "suggestedName": "Pleat-front midi skirt",
+      "colorName": "Dark umber",
+      "colorHex": "#3b332c",
+      "garment": "A-line midi skirt with a high waist and an overlapping front pleat, ending at mid-calf. Plain dark umber woven fabric with a matte, structured handle, shown with a matching waistcoat.",
+      "images": [
+        {
+          "file": "/images/products/wrap-front-midi-skirt-brown-1.webp",
+          "alt": "Woman in a dark umber A-line midi skirt with matching waistcoat and black ankle boots",
+          "source": "https://unsplash.com/photos/a-woman-in-a-brown-dress-holding-a-black-purse-x_8zvd6_up8",
+          "photographer": "Melbin Jacob"
+        },
+        {
+          "file": "/images/products/wrap-front-midi-skirt-brown-2.webp",
+          "alt": "Front view of the umber midi skirt showing the overlapping front pleat",
+          "source": "https://unsplash.com/photos/a-woman-in-a-trench-coat-looking-through-binoculars-4TgqH34FzAo",
+          "photographer": "Melbin Jacob"
+        },
+        {
+          "file": "/images/products/wrap-front-midi-skirt-brown-3.webp",
+          "alt": "Side view of the umber midi skirt showing the A-line shape and mid-calf length",
+          "source": "https://unsplash.com/photos/a-woman-in-a-brown-dress-and-black-boots-3EbASbuFCwU",
+          "photographer": "Melbin Jacob"
+        }
+      ]
+    },
+    {
+      "slug": "wide-leg-trousers-taupe",
+      "category": "trousers",
+      "gender": "women",
+      "suggestedName": "Wide-leg pleated trousers",
+      "colorName": "Taupe",
+      "colorHex": "#93807e",
+      "garment": "High-waisted wide-leg trousers with front pleats, a part-elasticated waistband and a full-length hem that covers the heel. Plain taupe woven fabric with a soft drape.",
+      "images": [
+        {
+          "file": "/images/products/wide-leg-trousers-taupe-1.webp",
+          "alt": "Taupe wide-leg trousers worn seated on a wooden stool with a tied white shirt",
+          "source": "https://unsplash.com/photos/stylish-woman-poses-confidently-in-a-studio-setting-fKyrrNb8Yj0",
+          "photographer": "Sergey Sokolov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-taupe-2.webp",
+          "alt": "Side view of the taupe trousers showing the wide leg and full-length hem",
+          "source": "https://unsplash.com/photos/woman-poses-on-a-stool-in-a-brown-studio-_-1BhQq6f5Q",
+          "photographer": "Sergey Sokolov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-taupe-3.webp",
+          "alt": "Taupe trousers from the side, showing the gathered waistband and front pleats",
+          "source": "https://unsplash.com/photos/a-woman-poses-elegantly-on-a-wooden-stool-8FruAR7J1Ow",
+          "photographer": "Sergey Sokolov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-taupe-4.webp",
+          "alt": "Close view of the high waist and front pleats of the taupe trousers",
+          "source": "https://unsplash.com/photos/a-woman-poses-in-a-white-shirt-and-pants-zV7QtvuY-Xw",
+          "photographer": "Sergey Sokolov"
+        }
+      ]
+    },
+    {
+      "slug": "wide-leg-trousers-burgundy",
+      "category": "trousers",
+      "gender": "women",
+      "suggestedName": "Wide-leg tailored trousers",
+      "colorName": "Burgundy",
+      "colorHex": "#80223e",
+      "garment": "Tailored wide-leg trousers with belt loops, deep front pleats and a floor-length leg. Plain burgundy woven suiting-type fabric with a light sheen, shown with a black belt.",
+      "images": [
+        {
+          "file": "/images/products/wide-leg-trousers-burgundy-1.webp",
+          "alt": "Woman in burgundy wide-leg trousers, black top and shaggy magenta jacket",
+          "source": "https://unsplash.com/photos/woman-in-burgundy-jacket-and-trousers-DE7DcwtPiRM",
+          "photographer": "Olek Buzunov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-burgundy-2.webp",
+          "alt": "Burgundy wide-leg trousers with one knee bent, showing the deep pleats",
+          "source": "https://unsplash.com/photos/woman-in-burgundy-trousers-and-wrap-9YHTsHjIlAs",
+          "photographer": "Olek Buzunov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-burgundy-3.webp",
+          "alt": "Full-length front view of the burgundy trousers with floor-length hem",
+          "source": "https://unsplash.com/photos/woman-in-burgundy-trousers-and-stole--jfLMe0edf0",
+          "photographer": "Olek Buzunov"
+        },
+        {
+          "file": "/images/products/wide-leg-trousers-burgundy-4.webp",
+          "alt": "Closer view of the burgundy trouser waist, belt loops and front pleats",
+          "source": "https://unsplash.com/photos/woman-in-burgundy-coat-and-trousers-7_rBVIrgxJs",
+          "photographer": "Olek Buzunov"
+        }
+      ]
+    },
+    {
+      "slug": "straight-leg-blue-jeans",
+      "category": "trousers",
+      "gender": "women",
+      "suggestedName": "Straight-leg jeans",
+      "colorName": "Mid blue",
+      "colorHex": "#4b7c98",
+      "garment": "Straight-leg five-pocket jeans with a high waist, a metal button fastening and belt loops, worn with the hems rolled to the ankle. Mid-blue washed denim with light fading on the thighs.",
+      "images": [
+        {
+          "file": "/images/products/straight-leg-blue-jeans-1.webp",
+          "alt": "Mid-blue straight-leg jeans worn seated with rolled hems and bare feet",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-a-chair-with-her-legs-crossed-R8BB9uDpVLc",
+          "photographer": "Diana Shchurova"
+        },
+        {
+          "file": "/images/products/straight-leg-blue-jeans-2.webp",
+          "alt": "Front view of the mid-blue jeans with the legs together, showing the wash and rolled hems",
+          "source": "https://unsplash.com/photos/a-woman-sitting-on-a-chair-with-her-legs-crossed-PxhQbrhLh6s",
+          "photographer": "Diana Shchurova"
+        },
+        {
+          "file": "/images/products/straight-leg-blue-jeans-3.webp",
+          "alt": "Side view of the mid-blue jeans worn sitting on the floor",
+          "source": "https://unsplash.com/photos/a-woman-sitting-in-a-chair-with-her-legs-crossed-pPjl6TGj8PU",
+          "photographer": "Diana Shchurova"
+        }
+      ]
+    },
+    {
+      "slug": "single-breasted-camel-coat",
+      "category": "outerwear",
+      "gender": "women",
+      "suggestedName": "Single-breasted long coat",
+      "colorName": "Camel",
+      "colorHex": "#a9743f",
+      "garment": "Long-sleeved single-breasted coat with notched lapels, dark buttons and flap hip pockets, cut straight to around the knee. Plain camel wool-look cloth with a smooth brushed surface.",
+      "images": [
+        {
+          "file": "/images/products/single-breasted-camel-coat-1.webp",
+          "alt": "Woman leaning against a white column in a knee-length camel coat over an olive outfit",
+          "source": "https://unsplash.com/photos/woman-in-brown-coat-and-gray-pants-standing-on-white-concrete-staircase-DsKcWDk6NEU",
+          "photographer": "The AW Creative Digital Marketing"
+        },
+        {
+          "file": "/images/products/single-breasted-camel-coat-2.webp",
+          "alt": "Closer view of the camel coat showing notched lapels, dark buttons and hip pockets",
+          "source": "https://unsplash.com/photos/woman-in-brown-coat-standing-on-sidewalk-during-daytime-0gS2Ia5a-Pw",
+          "photographer": "The AW Creative Digital Marketing"
+        },
+        {
+          "file": "/images/products/single-breasted-camel-coat-3.webp",
+          "alt": "Side view of the camel coat worn walking",
+          "source": "https://unsplash.com/photos/woman-in-brown-coat-standing-on-sidewalk-during-daytime-wUKY9lw2Y5Y",
+          "photographer": "The AW Creative Digital Marketing"
+        },
+        {
+          "file": "/images/products/single-breasted-camel-coat-4.webp",
+          "alt": "Camel coat worn open, hands in pockets, showing the full knee-length cut",
+          "source": "https://unsplash.com/photos/woman-in-brown-coat-standing-on-gray-concrete-stairs-during-daytime-UnIvyr3_WRk",
+          "photographer": "The AW Creative Digital Marketing"
+        }
+      ]
+    },
+    {
+      "slug": "chunky-button-cardigan-green",
+      "category": "outerwear",
+      "gender": "women",
+      "suggestedName": "Chunky-button cardigan",
+      "colorName": "Heather green",
+      "colorHex": "#45735f",
+      "garment": "Relaxed V-neck cardigan with a ribbed button band, large marbled buttons, full sleeves and deep flared rib cuffs. Heathered green soft knit with small pointelle holes running in lines.",
+      "images": [
+        {
+          "file": "/images/products/chunky-button-cardigan-green-1.webp",
+          "alt": "Woman in a heather green V-neck cardigan with large buttons and full sleeves",
+          "source": "https://unsplash.com/photos/a-woman-is-holding-a-feather-in-her-hand-Mq8-LAnpaPg",
+          "photographer": "Ihor Rapita"
+        },
+        {
+          "file": "/images/products/chunky-button-cardigan-green-2.webp",
+          "alt": "Back view of the green cardigan with arms raised",
+          "source": "https://unsplash.com/photos/a-woman-in-a-green-sweater-covering-her-face-with-her-hands-7HHvnxpS_PU",
+          "photographer": "Ihor Rapita"
+        },
+        {
+          "file": "/images/products/chunky-button-cardigan-green-3.webp",
+          "alt": "Close view of the marbled buttons, ribbed cuff and knit texture",
+          "source": "https://unsplash.com/photos/a-woman-wearing-a-green-sweater-with-buttons-on-it-CI_-YYORKec",
+          "photographer": "Ihor Rapita"
+        },
+        {
+          "file": "/images/products/chunky-button-cardigan-green-4.webp",
+          "alt": "Front view of the green cardigan over a white vest, showing the deep V-neck and flared cuff",
+          "source": "https://unsplash.com/photos/woman-in-green-knit-sweater-PcWmSZh_R78",
+          "photographer": "Ihor Rapita"
+        }
+      ]
+    },
+    {
+      "slug": "striped-pocket-shirt-rust",
+      "category": "shirts",
+      "gender": "men",
+      "suggestedName": "Bengal-stripe pocket shirt",
+      "colorName": "Rust and cream stripe",
+      "colorHex": "#965b48",
+      "garment": "Long-sleeved button-front shirt with a pointed collar, single chest pocket, buttoned cuffs and a curved hem. Vertical rust and cream stripes on a lightweight woven fabric with a soft, slightly crinkled finish.",
+      "images": [
+        {
+          "file": "/images/products/striped-pocket-shirt-rust-1.webp",
+          "alt": "Man in a rust and cream striped long-sleeved shirt with a chest pocket",
+          "source": "https://unsplash.com/photos/person-in-striped-shirt-with-watch-v3v44H2SPQ8",
+          "photographer": "Arlind Photography"
+        },
+        {
+          "file": "/images/products/striped-pocket-shirt-rust-2.webp",
+          "alt": "Striped shirt seen from the front with collar and chest pocket visible",
+          "source": "https://unsplash.com/photos/man-in-striped-shirt-with-watch-a6xsSPY66rY",
+          "photographer": "Arlind Photography"
+        },
+        {
+          "file": "/images/products/striped-pocket-shirt-rust-3.webp",
+          "alt": "Close view of the striped shirt front, buttons and buttoned cuff",
+          "source": "https://unsplash.com/photos/person-in-striped-shirt-with-watch-s7bvt2ivccQ",
+          "photographer": "Arlind Photography"
+        },
+        {
+          "file": "/images/products/striped-pocket-shirt-rust-4.webp",
+          "alt": "Close view of the rust and cream stripes, cuff and curved hem",
+          "source": "https://unsplash.com/photos/person-wearing-striped-shirt-and-watch-DovyQHJlB6E",
+          "photographer": "Arlind Photography"
+        }
+      ]
+    },
+    {
+      "slug": "washed-black-denim-shirt",
+      "category": "shirts",
+      "gender": "men",
+      "suggestedName": "Washed black denim shirt",
+      "colorName": "Washed black",
+      "colorHex": "#222425",
+      "garment": "Loose long-sleeved shirt with a pointed collar, metal snap-style front fastenings and two pointed flap chest pockets. Washed black denim-look fabric with faded seams.",
+      "images": [
+        {
+          "file": "/images/products/washed-black-denim-shirt-1.webp",
+          "alt": "Man in an oversized washed black denim shirt with flap chest pockets",
+          "source": "https://unsplash.com/photos/a-woman-with-black-hair-wearing-a-black-shirt-Rh6uYsNupRo",
+          "photographer": "Josue Dual"
+        },
+        {
+          "file": "/images/products/washed-black-denim-shirt-2.webp",
+          "alt": "Washed black shirt with one arm raised, showing the chest pocket and cuff",
+          "source": "https://unsplash.com/photos/a-man-with-black-hair-and-a-black-shirt-2PvrdYtXxhw",
+          "photographer": "Josue Dual"
+        },
+        {
+          "file": "/images/products/washed-black-denim-shirt-3.webp",
+          "alt": "Washed black shirt seen from the side, showing the loose sleeve and front fastenings",
+          "source": "https://unsplash.com/photos/a-man-smoking-a-cigarette-while-wearing-a-black-shirt-phSNw1GzFQo",
+          "photographer": "Josue Dual"
+        }
+      ]
+    },
+    {
+      "slug": "printed-camp-collar-shirt",
+      "category": "shirts",
+      "gender": "men",
+      "suggestedName": "Printed camp-collar shirt",
+      "colorName": "Cream with black and olive print",
+      "colorHex": "#d2ccbd",
+      "garment": "Short-sleeved button-front shirt with an open camp collar, a relaxed straight cut and a hem at the hip. Cream fabric with an all-over vertical wave print in black and muted olive.",
+      "images": [
+        {
+          "file": "/images/products/printed-camp-collar-shirt-1.webp",
+          "alt": "Man in a short-sleeved camp-collar shirt with a vertical wave print and tan trousers",
+          "source": "https://unsplash.com/photos/stylish-man-in-sunglasses-and-patterned-shirt-standing-outside-tYUlr7Lknf8",
+          "photographer": "MOHAMMAD AL JANNAT RAKIN"
+        },
+        {
+          "file": "/images/products/printed-camp-collar-shirt-2.webp",
+          "alt": "Printed camp-collar shirt worn seated outdoors",
+          "source": "https://unsplash.com/photos/a-young-man-sits-on-a-fallen-tree-trunk-outdoors-oUjxK2FEJlI",
+          "photographer": "MOHAMMAD AL JANNAT RAKIN"
+        },
+        {
+          "file": "/images/products/printed-camp-collar-shirt-3.webp",
+          "alt": "Three-quarter view of the printed shirt showing the open collar and short sleeves",
+          "source": "https://unsplash.com/photos/young-man-wearing-sunglasses-sitting-on-a-fallen-log-987CMomcXDU",
+          "photographer": "MOHAMMAD AL JANNAT RAKIN"
+        },
+        {
+          "file": "/images/products/printed-camp-collar-shirt-4.webp",
+          "alt": "Close view of the cream, black and olive wave print and dark buttons",
+          "source": "https://unsplash.com/photos/stylish-man-in-sunglasses-sits-on-a-log-outdoors-NzrYKI3pfyg",
+          "photographer": "MOHAMMAD AL JANNAT RAKIN"
+        }
+      ]
+    },
+    {
+      "slug": "oversized-washed-tee-charcoal",
+      "category": "tshirts",
+      "gender": "unisex",
+      "suggestedName": "Oversized washed T-shirt",
+      "colorName": "Washed charcoal",
+      "colorHex": "#605553",
+      "garment": "Oversized crew-neck T-shirt with dropped shoulders, wide elbow-length sleeves and a long body reaching the upper thigh. Plain washed charcoal jersey with a mottled finish and contrast stitching at the hem.",
+      "images": [
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-1.webp",
+          "alt": "Oversized washed charcoal T-shirt worn long, front view",
+          "source": "https://unsplash.com/photos/a-young-woman-in-an-oversized-t-shirt-and-sneakers-xsattfek-7A",
+          "photographer": "Anton K Wibowo",
+          "color": "Washed charcoal"
+        },
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-2.webp",
+          "alt": "Close view of the charcoal T-shirt showing the crew neck and wide sleeve",
+          "source": "https://unsplash.com/photos/woman-in-a-loose-t-shirt-jeans-and-gold-leaf-necklace-NvhS2F5rZQg",
+          "photographer": "Anton K Wibowo",
+          "color": "Washed charcoal"
+        },
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-3.webp",
+          "alt": "Side view of the charcoal T-shirt worn with blue jeans",
+          "source": "https://unsplash.com/photos/a-young-woman-in-a-loose-top-and-blue-jeans-49hQ1AQLPLU",
+          "photographer": "Anton K Wibowo",
+          "color": "Washed charcoal"
+        },
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-clay-brown-1.webp",
+          "alt": "Oversized washed tee in clay brown, photo 1",
+          "color": "Clay brown",
+          "source": "https://unsplash.com/photos/p8IDrQhhfxg",
+          "photographer": "antonkwibowo"
+        },
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-clay-brown-2.webp",
+          "alt": "Oversized washed tee in clay brown, photo 2",
+          "color": "Clay brown",
+          "source": "https://unsplash.com/photos/Ql9mE5hMhIo",
+          "photographer": "antonkwibowo"
+        },
+        {
+          "file": "/images/products/oversized-washed-tee-charcoal-clay-brown-3.webp",
+          "alt": "Oversized washed tee in clay brown, photo 3",
+          "color": "Clay brown",
+          "source": "https://unsplash.com/photos/GgO2z2nMF7s",
+          "photographer": "antonkwibowo"
+        }
+      ]
+    },
+    {
+      "slug": "ribbed-mock-neck-tee-cream",
+      "category": "tshirts",
+      "gender": "men",
+      "suggestedName": "Ribbed mock-neck knitted T-shirt",
+      "colorName": "Butter cream",
+      "colorHex": "#eedbb8",
+      "garment": "Short-sleeved knitted T-shirt with a mock neck, ribbed sleeve and hem bands and a regular fit ending at the waist. Plain butter-cream knit with vertical ribbing throughout.",
+      "images": [
+        {
+          "file": "/images/products/ribbed-mock-neck-tee-cream-1.webp",
+          "alt": "Man in a butter cream ribbed mock-neck knitted T-shirt and black trousers",
+          "source": "https://unsplash.com/photos/man-wearing-glasses-and-a-cream-ribbed-shirt-standing-x6kvgfWtJj8",
+          "photographer": "McFollis"
+        },
+        {
+          "file": "/images/products/ribbed-mock-neck-tee-cream-2.webp",
+          "alt": "Front view of the cream ribbed T-shirt with hands behind the back",
+          "source": "https://unsplash.com/photos/a-man-in-a-cream-ribbed-shirt-and-glasses-09SBYHxjA5c",
+          "photographer": "McFollis"
+        },
+        {
+          "file": "/images/products/ribbed-mock-neck-tee-cream-3.webp",
+          "alt": "Smiling man seated in the cream ribbed T-shirt, showing the sleeve band",
+          "source": "https://unsplash.com/photos/a-smiling-man-wearing-glasses-and-a-cream-ribbed-shirt-hCQGIM9Ds3E",
+          "photographer": "McFollis"
+        },
+        {
+          "file": "/images/products/ribbed-mock-neck-tee-cream-4.webp",
+          "alt": "Close view of the mock neck and vertical ribbing",
+          "source": "https://unsplash.com/photos/a-bald-black-man-in-a-cream-ribbed-turtleneck-shirt-ltnFVasqUzQ",
+          "photographer": "McFollis"
+        }
+      ]
+    },
+    {
+      "slug": "black-crew-neck-tee",
+      "category": "tshirts",
+      "gender": "men",
+      "suggestedName": "Crew-neck T-shirt",
+      "colorName": "Black",
+      "colorHex": "#060707",
+      "garment": "Short-sleeved T-shirt with a ribbed crew neck, turned sleeve cuffs and a relaxed straight body. Plain black mid-weight jersey with no print.",
+      "images": [
+        {
+          "file": "/images/products/black-crew-neck-tee-1.webp",
+          "alt": "Man in a plain black crew-neck T-shirt against a grey backdrop",
+          "source": "https://unsplash.com/photos/young-man-in-black-t-shirt-CfQrnngx6XA",
+          "photographer": "Ernest Flowers"
+        },
+        {
+          "file": "/images/products/black-crew-neck-tee-2.webp",
+          "alt": "Black T-shirt from a three-quarter angle, showing the sleeve and relaxed body",
+          "source": "https://unsplash.com/photos/young-adult-man-in-black-shirt-qBLjAKQxSx4",
+          "photographer": "Ernest Flowers"
+        },
+        {
+          "file": "/images/products/black-crew-neck-tee-3.webp",
+          "alt": "Close view of the ribbed crew neck of the black T-shirt",
+          "source": "https://unsplash.com/photos/young-man-wearing-glasses-and-necklace-M58t2XGsN7k",
+          "photographer": "Ernest Flowers"
+        }
+      ]
+    },
+    {
+      "slug": "straight-leg-trousers-stone",
+      "category": "trousers",
+      "gender": "men",
+      "suggestedName": "Straight-leg tailored trousers",
+      "colorName": "Stone",
+      "colorHex": "#98918b",
+      "garment": "Tailored straight-leg trousers with a loose leg and a hem that rests on the shoe. Plain stone-coloured woven fabric with a soft drape; the waist fastening is hidden by the jumper.",
+      "images": [
+        {
+          "file": "/images/products/straight-leg-trousers-stone-1.webp",
+          "alt": "Man seated on a wooden chair in stone tailored trousers and a black knitted half-zip",
+          "source": "https://unsplash.com/photos/a-young-man-in-casual-clothing-sits-on-a-chair-9uOc77HmX2c",
+          "photographer": "otabek xatipov"
+        },
+        {
+          "file": "/images/products/straight-leg-trousers-stone-2.webp",
+          "alt": "Side view of the stone trousers with one foot raised on the chair",
+          "source": "https://unsplash.com/photos/man-sitting-on-a-chair-against-a-white-background-Lwo0dDFkc94",
+          "photographer": "otabek xatipov"
+        },
+        {
+          "file": "/images/products/straight-leg-trousers-stone-3.webp",
+          "alt": "Detail of the stone trousers showing the drape of the leg and the hem over black shoes",
+          "source": "https://unsplash.com/photos/a-young-man-in-casual-clothing-sits-on-a-chair-9uOc77HmX2c",
+          "photographer": "otabek xatipov",
+          "detailCrop": true
+        }
+      ]
+    },
+    {
+      "slug": "black-cargo-trousers",
+      "category": "trousers",
+      "gender": "men",
+      "suggestedName": "Straight-leg cargo trousers",
+      "colorName": "Washed black",
+      "colorHex": "#222124",
+      "garment": "Straight-leg cargo trousers with slanted hip pockets, large flap pockets on both thighs and an ankle-length hem. Plain washed-black cotton-look twill with a button fly.",
+      "images": [
+        {
+          "file": "/images/products/black-cargo-trousers-1.webp",
+          "alt": "Black straight-leg cargo trousers worn with a white T-shirt and black trainers",
+          "source": "https://unsplash.com/photos/a-man-wearing-a-white-shirt-and-black-pants-vO4JyCv4KUs",
+          "photographer": "Sehajpal Singh"
+        },
+        {
+          "file": "/images/products/black-cargo-trousers-2.webp",
+          "alt": "Black cargo trousers at a slight angle, showing the thigh pocket",
+          "source": "https://unsplash.com/photos/a-person-holding-a-phone-hbN89rv8ZJk",
+          "photographer": "Sehajpal Singh"
+        },
+        {
+          "file": "/images/products/black-cargo-trousers-3.webp",
+          "alt": "Detail of the flap thigh pockets, hip pockets and fly of the black cargo trousers",
+          "source": "https://unsplash.com/photos/a-man-wearing-a-white-shirt-and-black-pants-vO4JyCv4KUs",
+          "photographer": "Sehajpal Singh",
+          "detailCrop": true
+        }
+      ]
+    },
+    {
+      "slug": "two-button-blazer-navy",
+      "category": "outerwear",
+      "gender": "men",
+      "suggestedName": "Two-button blazer",
+      "colorName": "Dark navy",
+      "colorHex": "#16232d",
+      "garment": "Single-breasted two-button blazer with notched lapels, patch hip pockets and long sleeves with buttoned cuffs. Plain dark navy textured woven cloth, cut close through the body and ending at the hip.",
+      "images": [
+        {
+          "file": "/images/products/two-button-blazer-navy-1.webp",
+          "alt": "Man in a dark navy two-button blazer over a stone T-shirt, outdoors",
+          "source": "https://unsplash.com/photos/man-in-blue-suit-jacket-wearing-black-sunglasses-ynEtj0AhKvw",
+          "photographer": "Cherosi"
+        },
+        {
+          "file": "/images/products/two-button-blazer-navy-2.webp",
+          "alt": "Dark navy blazer fastened at the front, showing the notched lapels and cuff",
+          "source": "https://unsplash.com/photos/man-in-black-suit-jacket-standing-near-white-wall-X5TVJHzm_qo",
+          "photographer": "Cherosi"
+        },
+        {
+          "file": "/images/products/two-button-blazer-navy-3.webp",
+          "alt": "Side view of the dark navy blazer showing the sleeve and hip-length cut",
+          "source": "https://unsplash.com/photos/man-in-black-suit-standing-on-stairs-tNMwSMgMJG0",
+          "photographer": "Cherosi"
+        },
+        {
+          "file": "/images/products/two-button-blazer-navy-4.webp",
+          "alt": "Man seated on a wooden bench in the dark navy blazer and matching trousers",
+          "source": "https://unsplash.com/photos/man-in-black-suit-jacket-and-black-pants-sitting-on-brown-wooden-stairs-_Qxxkl7eCug",
+          "photographer": "Cherosi"
+        }
+      ]
+    },
+    {
+      "slug": "tan-leather-look-biker-jacket",
+      "category": "outerwear",
+      "gender": "men",
+      "suggestedName": "Band-collar biker jacket",
+      "colorName": "Tan brown",
+      "colorHex": "#794e31",
+      "garment": "Zip-front jacket with a snap-tab band collar, quilted ribbed shoulder and sleeve panels and zipped chest pockets. Plain tan-brown leather-look material, cut close to the body and ending at the hip.",
+      "images": [
+        {
+          "file": "/images/products/tan-leather-look-biker-jacket-1.webp",
+          "alt": "Man in a tan brown band-collar biker jacket with zipped chest pockets",
+          "source": "https://unsplash.com/photos/man-in-brown-leather-zip-up-jacket-wearing-black-sunglasses-lI4WEdQei2w",
+          "photographer": "Maksym Tymchyk 🇺🇦"
+        },
+        {
+          "file": "/images/products/tan-leather-look-biker-jacket-2.webp",
+          "alt": "Tan jacket worn part open, showing the quilted sleeve panel",
+          "source": "https://unsplash.com/photos/man-in-brown-leather-jacket-wearing-black-sunglasses-bE6OvxczIc8",
+          "photographer": "Maksym Tymchyk 🇺🇦"
+        },
+        {
+          "file": "/images/products/tan-leather-look-biker-jacket-3.webp",
+          "alt": "Close view of the collar snap, quilted shoulder and zip of the tan jacket",
+          "source": "https://unsplash.com/photos/man-in-brown-leather-jacket-wearing-black-sunglasses-jvo1UJ-eQaU",
+          "photographer": "Maksym Tymchyk 🇺🇦"
+        },
+        {
+          "file": "/images/products/tan-leather-look-biker-jacket-4.webp",
+          "alt": "Tan jacket held open over a black T-shirt, showing the length and lining",
+          "source": "https://unsplash.com/photos/man-in-black-tank-top-and-brown-jacket-RTAfaIDbo5I",
+          "photographer": "Maksym Tymchyk 🇺🇦"
+        }
+      ]
+    },
+    {
+      "slug": "pointed-toe-black-pumps",
+      "category": "shoes",
+      "gender": "women",
+      "suggestedName": "Pointed-toe heels",
+      "colorName": "Black",
+      "colorHex": "#070402",
+      "garment": "Closed pointed-toe court shoes with a low-cut top line and a high slim heel. Plain black smooth leather-look upper with no strap or fastening.",
+      "images": [
+        {
+          "file": "/images/products/pointed-toe-black-pumps-1.webp",
+          "alt": "Pair of black pointed-toe heels on a yellow stool against a white wall",
+          "source": "https://unsplash.com/photos/black-leather-peep-toe-heeled-shoes-sl963NLr3bI",
+          "photographer": "Laura Chouette"
+        },
+        {
+          "file": "/images/products/pointed-toe-black-pumps-2.webp",
+          "alt": "Black heels seen from the side, showing the slim heel and pointed toe",
+          "source": "https://unsplash.com/photos/black-leather-heeled-shoes-on-yellow-chair-EZXKn9P2scc",
+          "photographer": "Laura Chouette"
+        },
+        {
+          "file": "/images/products/pointed-toe-black-pumps-3.webp",
+          "alt": "Detail of the black heel showing the back of the shoe and the low-cut top line",
+          "source": "https://unsplash.com/photos/black-leather-heeled-shoes-on-yellow-chair-EZXKn9P2scc",
+          "photographer": "Laura Chouette",
+          "detailCrop": true
+        }
+      ]
+    },
+    {
+      "slug": "toe-loop-leather-sandals",
+      "category": "shoes",
+      "gender": "women",
+      "suggestedName": "Braided toe-loop flat sandals",
+      "colorName": "Natural tan",
+      "colorHex": "#e2b27b",
+      "garment": "Flat slip-on sandals with a wide braided strap across the foot, a corded T-bar and a padded toe loop. Natural tan leather-look footbed with stitched and punched edging; straps are braided in beige and rose-gold tones.",
+      "images": [
+        {
+          "file": "/images/products/toe-loop-leather-sandals-1.webp",
+          "alt": "Pair of flat tan sandals with braided straps and toe loops in front of a silver vase",
+          "source": "https://unsplash.com/photos/a-pair-of-embellished-flat-sandals-on-a-marble-surface-jnTaH9K2S7U",
+          "photographer": "Farhan Chohan"
+        },
+        {
+          "file": "/images/products/toe-loop-leather-sandals-2.webp",
+          "alt": "Close view of the tan sandals showing the braided strap, corded T-bar and toe loop",
+          "source": "https://unsplash.com/photos/embellished-flat-sandals-on-a-white-rug-b5DoQuZx0vY",
+          "photographer": "Farhan Chohan"
+        },
+        {
+          "file": "/images/products/toe-loop-leather-sandals-3.webp",
+          "alt": "Tan toe-loop sandals seen from above on a pale rug",
+          "source": "https://unsplash.com/photos/a-pair-of-tan-kolhapuri-chappals-with-decorative-straps-PLS3eUEXl5U",
+          "photographer": "Farhan Chohan"
+        }
+      ]
+    },
+    {
+      "slug": "lace-up-cap-toe-boots",
+      "category": "shoes",
+      "gender": "men",
+      "suggestedName": "Lace-up cap-toe boots",
+      "colorName": "Dark brown",
+      "colorHex": "#3d2822",
+      "garment": "Ankle-height lace-up boots with a stitched cap toe, metal eyelets and speed hooks, and a low stacked heel. Dark brown grained leather-look upper with matching laces and a welted sole.",
+      "images": [
+        {
+          "file": "/images/products/lace-up-cap-toe-boots-1.webp",
+          "alt": "Pair of dark brown lace-up cap-toe boots on a white surface",
+          "source": "https://unsplash.com/photos/brown-leather-lace-up-boots-esxf7PJmExQ",
+          "photographer": "Zac Wolff"
+        },
+        {
+          "file": "/images/products/lace-up-cap-toe-boots-2.webp",
+          "alt": "Closer view of the dark brown boots showing the eyelets, speed hooks and laces",
+          "source": "https://unsplash.com/photos/black-leather-lace-up-boots-WV5kz6g5sFs",
+          "photographer": "Zac Wolff"
+        },
+        {
+          "file": "/images/products/lace-up-cap-toe-boots-3.webp",
+          "alt": "Dark brown lace-up boots on a dark surface, showing the stitched toe and welted sole",
+          "source": "https://unsplash.com/photos/brown-leather-lace-up-boots-818_HSWlayI",
+          "photographer": "Zac Wolff"
+        }
+      ]
+    },
+    {
+      "slug": "burnished-chelsea-boots",
+      "category": "shoes",
+      "gender": "men",
+      "suggestedName": "Burnished Chelsea boots",
+      "colorName": "Chestnut brown",
+      "colorHex": "#5a2c1c",
+      "garment": "Ankle-height pull-on Chelsea boots with dark elasticated side panels, a fabric heel tab and a low stacked heel. Burnished chestnut-brown smooth leather-look upper with a darker, softly pointed toe.",
+      "images": [
+        {
+          "file": "/images/products/burnished-chelsea-boots-1.webp",
+          "alt": "Pair of burnished chestnut Chelsea boots shown at an angle against a grey background",
+          "source": "https://unsplash.com/photos/a-pair-of-polished-brown-leather-chelsea-boots-AwhukWqsfSs",
+          "photographer": "Husien Bisky"
+        },
+        {
+          "file": "/images/products/burnished-chelsea-boots-2.webp",
+          "alt": "Chestnut Chelsea boots lying on a slab of wood, showing the side profile and sole edge",
+          "source": "https://unsplash.com/photos/a-pair-of-brown-leather-chelsea-boots-on-wood-ju-B5nlGXzE",
+          "photographer": "Husien Bisky"
+        },
+        {
+          "file": "/images/products/burnished-chelsea-boots-3.webp",
+          "alt": "Detail of the elasticated side panel, heel tab and burnished upper",
+          "source": "https://unsplash.com/photos/a-pair-of-polished-brown-leather-chelsea-boots-AwhukWqsfSs",
+          "photographer": "Husien Bisky",
+          "detailCrop": true
+        }
+      ]
+    }
+  ],
+  "site": {
+    "cat-dresses": {
+      "file": "/images/site/cat-dresses.webp",
+      "alt": "Woman in a green striped belted shirt dress sitting on a harbour wall",
+      "source": "https://unsplash.com/photos/stylish-woman-in-green-dress-sitting-by-a-sunny-harbor-5J4HXWgJOPA",
+      "photographer": "Laura Chouette"
+    },
+    "cat-tops": {
+      "file": "/images/site/cat-tops.webp",
+      "alt": "Woman in a white button-front blouse against a cream curtain",
+      "source": "https://unsplash.com/photos/young-woman-poses-in-a-white-shirt-oN0QUow0yNo",
+      "photographer": "Brooke Balentine"
+    },
+    "cat-skirts": {
+      "file": "/images/site/cat-skirts.webp",
+      "alt": "Woman in a black satin midi skirt, white T-shirt and white boots",
+      "source": "https://unsplash.com/photos/a-woman-with-long-hair-wearing-a-white-shirt-and-black-skirt-myWZQ5FHn9k",
+      "photographer": "Liviu Boldis"
+    },
+    "cat-trousers": {
+      "file": "/images/site/cat-trousers.webp",
+      "alt": "Woman in black wide-leg trousers and a pink top against a white studio background",
+      "source": "https://unsplash.com/photos/a-woman-poses-in-a-pink-top-and-black-pants-910xXvwN_yY",
+      "photographer": "Zaven Baghdasaryan"
+    },
+    "cat-tshirts": {
+      "file": "/images/site/cat-tshirts.webp",
+      "alt": "Man in a textured cream T-shirt beside a blue door",
+      "source": "https://unsplash.com/photos/mann-mit-tatowierungen-der-an-die-wand-lehnt-YWO49A09KwE",
+      "photographer": "Luiz Rogério Nunes"
+    },
+    "cat-shirts": {
+      "file": "/images/site/cat-shirts.webp",
+      "alt": "White collared shirts on wooden hangers",
+      "source": "https://unsplash.com/photos/white-and-brown-clothes-hanger-prm2twhXhF8",
+      "photographer": "Benjamin Salvatore"
+    },
+    "cat-outerwear": {
+      "file": "/images/site/cat-outerwear.webp",
+      "alt": "Woman in an oversized taupe wool-look coat",
+      "source": "https://unsplash.com/photos/woman-in-gray-coat-standing-66gf8UpnVh8",
+      "photographer": "Vlady Nykulyak"
+    },
+    "cat-shoes": {
+      "file": "/images/site/cat-shoes.webp",
+      "alt": "Pair of brown brogue shoes balanced on a piece of wood",
+      "source": "https://unsplash.com/photos/brown-leather-wingtip-oxford-shoes-on-wooden-surface-2jQ6YwDbiGI",
+      "photographer": "Husien Bisky"
+    },
+    "store-interior": {
+      "file": "/images/site/store-interior.webp",
+      "alt": "Clothing shop interior with hanging rails, pendant lamps and a full-length mirror",
+      "source": "https://unsplash.com/photos/clothing-boutique-interior-with-hanging-racks-qnKhZJPKFD8",
+      "photographer": "Clark Street Mercantile"
+    },
+    "store-rail": {
+      "file": "/images/site/store-rail.webp",
+      "alt": "Neutral-toned clothes on a rail beside dried pampas grass",
+      "source": "https://unsplash.com/photos/hanged-top-on-brown-and-white-clothes-horse-TS--uNw-JqE",
+      "photographer": "Alyssa Strohmann"
+    },
+    "store-front": {
+      "file": "/images/site/store-front.webp",
+      "alt": "Lit clothing shop window in a dark brick building at night",
+      "source": "https://unsplash.com/photos/store-window-display-with-mannequins-at-night-I5XMu2AUR10",
+      "photographer": "Alex Oviedo"
+    },
+    "fitting-room": {
+      "file": "/images/site/fitting-room.webp",
+      "alt": "Curtained fitting-room cubicle in warm light",
+      "source": "https://unsplash.com/photos/empty-fitting-rooms-with-curtains-and-numbers-KxRzdLHnHJ4",
+      "photographer": "Laura Durán"
+    },
+    "about-tailor": {
+      "file": "/images/site/about-tailor.webp",
+      "alt": "Tailor adjusting the lapel of a pinstripe jacket on a stand",
+      "source": "https://unsplash.com/photos/man-in-black-and-white-suit-holding-silver-and-gold-trophy-By2HJtl3dh0",
+      "photographer": "Bundo Kim"
+    },
+    "about-fabric": {
+      "file": "/images/site/about-fabric.webp",
+      "alt": "Stacked rolls of natural linen and canvas cloth",
+      "source": "https://unsplash.com/photos/white-rolled-paper-on-brown-wooden-surface-aR_A9IDRhfg",
+      "photographer": "Kaja Reichardt"
+    },
+    "svc-alterations": {
+      "file": "/images/site/svc-alterations.webp",
+      "alt": "Hands guiding pinstripe cloth through a sewing machine",
+      "source": "https://unsplash.com/photos/a-woman-using-a-sewing-machine-to-sew-clothes-upKXvfgKABY",
+      "photographer": "Collab Media"
+    },
+    "svc-hemming": {
+      "file": "/images/site/svc-hemming.webp",
+      "alt": "Cream cloth with a folded and pinned hem on a paper pattern",
+      "source": "https://unsplash.com/photos/fabric-marked-with-pins-for-sewing-AILKWsV8BjI",
+      "photographer": "Kristina Tochilko"
+    },
+    "svc-styling": {
+      "file": "/images/site/svc-styling.webp",
+      "alt": "Woman choosing a garment from a rail of clothes",
+      "source": "https://unsplash.com/photos/a-woman-chooses-clothes-from-a-rack-1vx0EeqoSvc",
+      "photographer": "Vitaly Gariev"
+    },
+    "dept-atelier": {
+      "file": "/images/site/dept-atelier.webp",
+      "alt": "Dressmaker beside a dress form in a sewing studio",
+      "source": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-dress-on-a-mannequin-r0FsA9vcLKw",
+      "photographer": "Sable Flow"
+    },
+    "jrn-white-shirt": {
+      "file": "/images/site/jrn-white-shirt.webp",
+      "alt": "White, blue and pink shirts on wooden hangers",
+      "source": "https://unsplash.com/photos/white-and-purple-button-up-shirt-kY8hmUQV9Ek",
+      "photographer": "Nimble Made"
+    },
+    "jrn-denim-care": {
+      "file": "/images/site/jrn-denim-care.webp",
+      "alt": "Person holding a stack of folded jeans",
+      "source": "https://unsplash.com/photos/person-holding-stack-of-denim-jeans-EDSTj4kCUcw",
+      "photographer": "Maude Frédérique Lavoie"
+    },
+    "jrn-size": {
+      "file": "/images/site/jrn-size.webp",
+      "alt": "Tape measure on striped cloth beside a sketched pattern",
+      "source": "https://unsplash.com/photos/gold-and-silver-bracelet-on-white-paper-L80cC_5nAFI",
+      "photographer": "Studio Crevettes"
+    },
+    "jrn-capsule": {
+      "file": "/images/site/jrn-capsule.webp",
+      "alt": "Small selection of neutral clothes on a hanging rail",
+      "source": "https://unsplash.com/photos/assorted-clothes-in-wooden-hangers-dlxLGIy-2VU",
+      "photographer": "Priscilla Du Preez 🇨🇦"
+    },
+    "jrn-shoes": {
+      "file": "/images/site/jrn-shoes.webp",
+      "alt": "Polished tan brogue shoes on a dark wooden surface",
+      "source": "https://unsplash.com/photos/brown-leather-shoes-on-brown-wooden-floor-1533mFaBebM",
+      "photographer": "Monaal Garg"
+    }
+  }
+}

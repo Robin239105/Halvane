@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+!.env.example
+data/*.db*
+public/uploads/*
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+# Copied from @mediapipe/tasks-vision by npm install
+public/models/wasm

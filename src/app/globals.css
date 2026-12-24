@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-ink: #111112;        /* text, buttons, dark rooms */
+  --color-soft: #5f6066;       /* secondary text on paper, 6:1 */
+  --color-lacquer: #cf0a1e;    /* the boots: wordmark, sale prices, active and hover states. Never large fields. */
+  --color-lacquer-deep: #a30716;
+  --color-paper: #ffffff;
+  --color-mist: #f0f0f2;       /* image wells, quiet panels */
+  --color-desk: #e9e9ed;       /* the surface behind the panels in the admin */
+  --color-line: #d9d9de;
+  --color-dusk: #cdd0ec;       /* evening sky from the campaign: selection and small markers */
+  --color-good: #21653f;
+  --color-warn: #8a5200;
+  --color-bad: #b3261e;
+
+  --font-display: var(--font-jost), "Century Gothic", sans-serif;
+  --font-sans: var(--font-jost), "Century Gothic", sans-serif;
+
+  --radius-*: initial;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-full: 999px;
+
+  --ease-brand: cubic-bezier(0.7, 0, 0.15, 1);
+  --shadow-lift: 0 18px 40px -18px rgb(17 17 18 / 0.35);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  /* Jost has a small x-height, so everything is set a step larger. */
+  html { font-size: 106.25%; }
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: var(--color-dusk); }
+  button, [role="button"], summary, label:has(input) { cursor: pointer; }
+  ::selection { background: var(--color-dusk); color: var(--color-ink); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@utility display { font-family: var(--font-display); font-weight: 500; line-height: 1; letter-spacing: -0.025em; }
+
+/* On the shop site headings are capitals, like the wordmark. The admin keeps sentence case. */
+[data-site] .display { text-transform: uppercase; letter-spacing: -0.015em; }
+@utility title { font-family: var(--font-display); font-weight: 500; line-height: 0.95; letter-spacing: -0.015em; text-transform: uppercase; color: var(--color-lacquer); font-size: clamp(2.8rem, 7.4vw, 7rem); }
+
+/* Capitals that fill the line, see fit-title.tsx. A 0.7em line box is exactly the height of Jost's capitals, so
+   "half across the photo" is a plain -0.35em. */
+.fit-title {
+  --w: var(--w1); --lh: 0.7;
+  font-family: var(--font-display); font-weight: 500; text-transform: uppercase; white-space: nowrap; color: var(--color-lacquer);
+  font-size: min(calc(100cqw / (var(--w) + 0.02)), max(3.2rem, var(--cap))); line-height: calc(var(--lh) * 1em); margin-inline-start: -0.06em;
+}
+.fit-title-over { margin-top: calc(var(--lh) * -0.5em); }
+.fit-title-two { --lh: 0.88; font-size: min(calc(100cqw / (var(--w) + 0.02)), max(3.2rem, 11cqw)); }
+/* Jost's capital J hangs below the line and to the left. */
+.fit-title-j { padding-bottom: 0.18em; }
+.fit-title-j-first { margin-inline-start: 0.1em; font-size: min(calc(100cqw / (var(--w) + 0.16)), max(3.2rem, var(--cap))); }
+@media (max-width: 767px) { .fit-title-narrow { --w: var(--w2); --lh: 0.88; } }
+
+@utility shell { width: 100%; max-width: 96rem; margin-inline: auto; padding-inline: var(--gutter); }
+:root { --gutter: clamp(1rem, 2.4vw, 2.25rem); }
+
+/* The wordmark. On the home page it starts as wide as the window, across the foot of the films,
+   and shrinks into the header as --p goes 0 to 1 (set on scroll in header.tsx). */
+.brand { position: absolute; top: 50%; left: 50%; width: 8.2rem; translate: -50% -50%; color: var(--color-lacquer); }
+.brand[data-hero] {
+  --full: calc(100vw - 2 * var(--gutter));
+  width: calc(var(--full) * (1 - var(--p, 0)) + 8.2rem * var(--p, 0));
+  transform: translateY(calc((var(--hero-h) + 2rem) * (1 - var(--p, 0))));
+}
+.brand[data-hero]:not([data-docked]) { pointer-events: none; }
+:root { --hero-h: calc(100svh - 6.2rem - var(--word-h) / 2); --word-h: calc((100vw - 2 * var(--gutter)) * 0.18); }
+@media (max-width: 767px) { :root { --hero-h: calc(100svh - 9rem - var(--word-h) / 2); } }
+
+/* Drawers and modals are native dialogs. */
+dialog.drawer { margin: 0 0 0 auto; height: 100dvh; max-height: none; width: min(27rem, 100vw); max-width: none; }
+dialog.drawer[data-side="left"] { margin: 0 auto 0 0; }
+dialog.drawer, dialog.sheet { transition: translate 0.35s var(--ease-brand), opacity 0.25s, overlay 0.35s allow-discrete, display 0.35s allow-discrete; }
+dialog.drawer:not([open]) { translate: 100% 0; }
+dialog.drawer[data-side="left"]:not([open]) { translate: -100% 0; }
+dialog.sheet:not([open]) { opacity: 0; }
+@starting-style {
+  dialog.drawer[open] { translate: 100% 0; }
+  dialog.drawer[data-side="left"][open] { translate: -100% 0; }
+  dialog.sheet[open] { opacity: 0; }
+}
+dialog::backdrop { background: rgb(17 17 18 / 0.5); }
+body:has(dialog[open]) { overflow: hidden; }
+
+/* The admin after dark. The same tokens turned over, so every admin screen works in both without its own dark styles.
+   The admin's own bars wear it all the time. */
+.night {
+  color-scheme: dark; color: var(--color-ink);
+  --color-white: #1a1a1d; --color-paper: #111113; --color-desk: #0b0b0d; --color-mist: #29292e; --color-line: #37373d;
+  --color-ink: #f3f3f5; --color-soft: #a9abb5; --color-lacquer: #ff6670; --color-lacquer-deep: #ff8a91; --color-dusk: #434975;
+  --color-good: #74d19c; --color-warn: #f1b860; --color-bad: #ff8179;
+}
+/* The admin frame: --foot is the bar fixed to the bottom, the status bar on a desk and the menu on a phone. */
+[data-desk] { --foot: 4rem; --head: 3.25rem; }
+@media (min-width: 1024px) { [data-desk] { --foot: 1.9rem; } }
+
+/* A card photo fading in after its colour was changed. */
+@media (prefers-reduced-motion: no-preference) { .wash { animation: wash 0.45s ease-out; } }
+@keyframes wash { from { opacity: 0; } }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* ---- The home page in motion ----
+   Everything is tied to the scroll with CSS scroll timelines. Each piece is laid out complete and still first; the movement
+   is added only where the browser has timelines and the visitor has not asked for less motion. */
+.lines-film { position: relative; display: block; flex: 1; min-width: 0; overflow: hidden; height: 1.05em; background: var(--color-mist); }
+.run { padding-block: 1rem; }
+.run-window { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-top: 2rem; }
+.run-track { display: flex; gap: clamp(0.75rem, 1.6vw, 1.75rem); width: max-content; padding-inline: var(--gutter); }
+.run-card { flex: none; width: 68vw; max-width: 24rem; scroll-snap-align: start; }
+.slide { overflow-x: auto; }
+.slide-track { display: flex; width: max-content; gap: 0.6em; padding-inline: var(--gutter); font-size: clamp(3.4rem, 10vw, 10rem); }
+.grow-pin { position: relative; height: calc(100svh - 4rem); min-height: 34rem; overflow: clip; background: var(--color-ink); }
+.grow-film { position: absolute; inset: 0; overflow: hidden; }
+.grow-film::after { content: ""; position: absolute; inset: 0; background: rgb(17 17 18 / 0.35); }
+.grow-text { position: absolute; inset: auto 0 0; padding-bottom: clamp(2rem, 5vw, 4.5rem); }
+.group:hover .drift { filter: brightness(1.04); }
+@media (max-width: 767px) { .lines-film { flex: none; height: 34vw; } }
+@media (min-width: 768px) {
+  .doors > li { flex: 1 1 0; min-width: 0; transition: flex-grow 0.9s var(--ease-brand); }
+  .doors > li:is(:hover, :focus-within) { flex-grow: 1.55; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Photos open like a shutter and drift inside their frame. */
+    .unveil { animation: unveil linear both; animation-timeline: view(); animation-range: entry 0% entry 75%; }
+    .drift { animation: drift linear both; animation-timeline: view(); }
+    .float-up { animation: float-up linear both; animation-timeline: view(); }
+    /* The films open inside the words. */
+    .lines-row { view-timeline: --row block; }
+    .lines-film { animation: lines-film linear both; animation-timeline: --row; animation-range: entry 100% cover 45%; }
+    .slide { overflow-x: clip; }
+    .slide-track { animation: slide linear both; animation-timeline: view(); }
+    .grow { height: 230svh; view-timeline: --grow block; }
+    .grow-pin { position: sticky; top: 4rem; background: none; }
+    .grow-film { animation: grow-film linear both; animation-timeline: --grow; animation-range: entry 30% contain 40%; }
+    .grow-text { animation: grow-text linear both; animation-timeline: --grow; animation-range: contain 30% contain 52%; }
+    .rise { overflow: hidden; view-timeline: --rise block; }
+    .rise path { animation: rise linear both; animation-timeline: --rise; animation-range: entry calc(var(--i) * 6%) entry calc(55% + var(--i) * 6%); }
+    @media (min-width: 1024px) and (min-height: 600px) and (pointer: fine) {
+      .run { height: 330svh; padding-block: 0; view-timeline: --run block; }
+      .run-pin { position: sticky; top: 4rem; height: calc(100svh - 4rem); display: flex; flex-direction: column; justify-content: center; overflow-x: clip; }
+      .run-window { overflow: visible; margin-top: clamp(1rem, 3svh, 2.5rem); }
+      .run-card { width: min(27vw, 46svh); max-width: none; }
+      .run-track { animation: run linear both; animation-timeline: --run; animation-range: contain 0% contain 100%; }
+    }
+  }
+}
+@keyframes unveil { from { clip-path: inset(22% 9% 0 9%); } to { clip-path: inset(0); } }
+@keyframes drift { from { scale: 1.16; translate: 0 -4%; } to { scale: 1.16; translate: 0 4%; } }
+@keyframes float-up { from { translate: 0 9rem; } to { translate: 0 -9rem; } }
+@keyframes lines-film { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes slide { from { transform: translateX(12vw); } to { transform: translateX(calc(-100% + 88vw)); } }
+@keyframes grow-film { from { clip-path: inset(6% 32% 30%); } to { clip-path: inset(0); } }
+@keyframes grow-text { from { opacity: 0; translate: 0 5rem; } to { opacity: 1; translate: 0 0; } }
+@keyframes rise { from { translate: 0 105%; } to { translate: 0 0; } }
+@keyframes run { to { transform: translateX(calc(-100% + 100vw)); } }
