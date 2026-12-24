@@ -14,7 +14,6 @@ import { notFound } from "next/navigation";
 type Props = { params: Promise<{ slug: string }> };
 const active = eq(schema.services.active, true);
 const find = async (p: Props["params"]) => db.select().from(schema.services).where(and(eq(schema.services.slug, (await p).slug), active)).get();
-export const generateStaticParams = () => db.select({ slug: schema.services.slug }).from(schema.services).where(active).all();
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = await find(params);
   return s ? { title: `${s.name}, ${money(s.priceCents)}`, description: s.summary, alternates: { canonical: `/services/${s.slug}` }, openGraph: { images: s.image ? [s.image] : undefined } } : {};

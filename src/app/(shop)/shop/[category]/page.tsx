@@ -8,7 +8,6 @@ import { Suspense } from "react";
 import { ShopView } from "../shop-view";
 
 type Props = { params: Promise<{ category: string }> };
-export const generateStaticParams = () => allCategories().map((c) => ({ category: c.slug }));
 const find = async (params: Props["params"]) => { const { category } = await params; return allCategories().find((c) => c.slug === category); };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

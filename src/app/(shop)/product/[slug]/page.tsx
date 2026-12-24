@@ -15,7 +15,6 @@ import { Gallery } from "./gallery";
 import { ReviewForm } from "./review-form";
 
 type Props = { params: Promise<{ slug: string }> };
-export const generateStaticParams = () => activeProducts().map((p) => ({ slug: p.slug }));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = productBySlug((await params).slug);

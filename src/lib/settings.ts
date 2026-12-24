@@ -1,3 +1,4 @@
+import { DEFAULT_SETTINGS } from "@/content/settings";
 import { db, schema } from "@/db";
 import { z } from "zod";
 
@@ -25,24 +26,6 @@ export const settingsSchema = z.object({
   hours: z.array(day).length(7),
 });
 export type Settings = z.infer<typeof settingsSchema>;
-
-const open = { open: 600, close: 1140, closed: false };
-export const DEFAULT_SETTINGS: Settings = {
-  shopName: "Halvane",
-  announcement: "Free delivery over $150. Free returns for 30 days.",
-  email: "",
-  phone: "",
-  addressLine: "",
-  city: "",
-  postcode: "",
-  country: "",
-  currency: "USD",
-  shippingCents: 900,
-  freeShippingOverCents: 15000,
-  returnDays: 30,
-  instagram: "", tiktok: "", pinterest: "",
-  hours: [{ open: 660, close: 1020, closed: false }, { ...open, closed: true }, open, open, { ...open, close: 1200 }, { ...open, close: 1200 }, open],
-};
 
 export const addressLines = (s: Settings) => [s.addressLine, [s.city, s.postcode].filter(Boolean).join(" "), s.country].filter(Boolean);
 

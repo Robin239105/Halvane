@@ -6,7 +6,6 @@ import { z } from "zod";
 import { parse, refreshShop, zid, zidOrNew, zimageOrNone, zneed, ztext, zwhole } from "../_lib/form";
 import { done, type FormState } from "../_lib/state";
 import { atomic, claimSlug, stop } from "../_lib/tx";
-import { dropUnused } from "../_lib/uploads";
 
 const { categories, products } = schema;
 const form = z.object({ id: zidOrNew, name: zneed("a name", 60), slug: ztext(80), description: ztext(400), image: zimageOrNone, sort: zwhole(0, 9999) });
@@ -24,7 +23,6 @@ export async function saveCategory(_: FormState, fd: FormData): Promise<FormStat
     return old?.image;
   });
   if (r.problem) return r.problem;
-  await dropUnused([r.value]);
   refreshShop();
   return done("Category saved.", "/admin/categories");
 }
@@ -39,7 +37,6 @@ export async function deleteCategory(_: FormState, fd: FormData): Promise<FormSt
     return tx.delete(categories).where(eq(categories.id, p.data.id)).returning().get()?.image;
   });
   if (r.problem) return r.problem;
-  await dropUnused([r.value]);
   refreshShop();
   return done("Category deleted.", "/admin/categories");
 }

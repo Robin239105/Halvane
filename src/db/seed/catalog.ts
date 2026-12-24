@@ -1,4 +1,4 @@
-import type { GarmentSpec } from "../src/lib/garment";
+import type { GarmentSpec } from "@/lib/garment";
 
 export type Piece = {
   slug: string; name: string; category: string; gender: "women" | "men" | "unisex"; priceCents: number; compareAtCents?: number; featured?: boolean;

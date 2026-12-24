@@ -8,7 +8,6 @@ import { z } from "zod";
 import { parse, refreshShop, zflag, zid, zidOrNew, zimage, zjson, zmoney, zmoneyOrNone, zneed, ztext } from "../_lib/form";
 import { done, fail, type FormState } from "../_lib/state";
 import { atomic, claimSlug, stop, type Tx } from "../_lib/tx";
-import { dropUnused } from "../_lib/uploads";
 
 const { products, productImages, variants, orderItems, orders, categories } = schema;
 const rowId = z.number().int().positive().nullable();
@@ -109,7 +108,6 @@ export async function saveProduct(_: FormState, fd: FormData): Promise<FormState
     return { id, dropped: oldImages.filter((o) => !keptImages.has(o.id)).map((o) => o.url) };
   });
   if (r.problem) return r.problem;
-  await dropUnused(r.value.dropped);
   refreshShop();
   return done("Product saved.", editing ? undefined : `/admin/products/${r.value.id}`);
 }
@@ -160,7 +158,6 @@ export async function deleteProduct(_: FormState, fd: FormData): Promise<FormSta
     return urls;
   });
   if (r.problem) return r.problem;
-  if (r.value) await dropUnused(r.value);
   refreshShop();
   return r.value ? done("Product deleted.", "/admin/products") : done("This product has been ordered, so it was archived instead of deleted.");
 }

@@ -8,7 +8,6 @@ import { notFound } from "next/navigation";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
-export const generateStaticParams = () => Object.keys(policies(getSettings())).map((slug) => ({ slug }));
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = policies(getSettings())[slug];

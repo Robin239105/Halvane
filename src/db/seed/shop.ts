@@ -1,11 +1,11 @@
-/** Starter content. Each table is filled only while it is empty, so admin edits are never overwritten. */
-import { db, schema } from "../src/db/index";
-import { DEFAULT_SETTINGS } from "../src/lib/settings";
+/** The shop as it opens: catalogue, services, team, journal and the admin login. */
+import { seededHash } from "@/lib/password";
+import type { Db } from "../index";
+import * as schema from "../schema";
 import { CATALOG } from "./catalog";
 import manifest from "./images.json";
 
 const site = (n: string) => `/images/site/${n}.webp`;
-const empty = (t: Parameters<ReturnType<typeof db.select>["from"]>[0]) => !db.select().from(t).limit(1).all().length;
 
 const CATEGORIES = [
   ["dresses", "Dresses", "For Tuesdays, weddings and everything between. Shapes that move when you do.", "cat-dresses"],
@@ -97,28 +97,28 @@ Cedar shoe trees hold the shape and dry the lining. Crumpled newspaper is a dece
 Brush off dirt, wipe with a damp cloth, and once a month work in a little cream. Get heels replaced before you wear through to the sole. It costs a fraction of new shoes.` },
 ];
 
-export function seed() {
+export function seedShop(db: Db) {
   const missing = [...CATALOG.filter((c) => !manifest.products.some((m) => m.slug === c.slug)).map((c) => c.slug)];
   if (missing.length) throw new Error(`Catalogue pieces without photos: ${missing.join(", ")}`);
   db.transaction((tx) => {
-    if (empty(schema.settings)) tx.insert(schema.settings).values({ id: 1, data: { ...DEFAULT_SETTINGS, instagram: "https://www.instagram.com/", tiktok: "https://www.tiktok.com/", pinterest: "https://www.pinterest.com/" } }).run();
-    if (empty(schema.categories)) CATEGORIES.forEach(([slug, name, description, img], sort) => tx.insert(schema.categories).values({ slug, name, description, image: site(img), sort }).run());
-    if (empty(schema.services)) SERVICES.forEach((s, sort) => tx.insert(schema.services).values({ ...s, sort }).run());
-    if (empty(schema.staff)) tx.insert(schema.staff).values(STAFF).run();
-    if (empty(schema.posts)) POSTS.forEach((p, i) => tx.insert(schema.posts).values({ ...p, image: site(p.image), status: "published", publishedAt: new Date(Date.now() - i * 9 * 864e5) }).run());
-    if (empty(schema.coupons)) tx.insert(schema.coupons).values({ code: "WELCOME10", type: "percent", value: 10, minSubtotalCents: 5000 }).run();
-    if (empty(schema.products)) {
-      const cats = tx.select().from(schema.categories).all();
-      // Inserted last to first: the shop lists newest first, so it opens in catalogue order.
-      CATALOG.map((c, n) => [c, n] as const).reverse().forEach(([c, n]) => {
-        const { slug, category, colors, sizes, stock, ...rest } = c;
-        const m = manifest.products.find((p) => p.slug === slug)!;
-        const product = tx.insert(schema.products).values({ ...rest, slug, categoryId: cats.find((x) => x.slug === category)!.id, status: "active" }).returning().get();
-        m.images.forEach((im, sort) => tx.insert(schema.productImages).values({ productId: product.id, url: im.file, alt: im.alt, color: "color" in im ? String(im.color) : "", sort }).run());
-        colors.forEach(([color, colorHex], ci) => sizes.forEach((size, si) => tx.insert(schema.variants).values({
-          productId: product.id, size, color, colorHex, sku: `HV${String(n + 1).padStart(3, "0")}-${ci + 1}-${size}`, stock: stock?.[si] ?? 8,
-        }).run()));
-      });
-    }
+    // First in, so the admin has the same id in every process and a login holds across them.
+    const { ADMIN_EMAIL, ADMIN_PASSWORD } = process.env;
+    if (ADMIN_PASSWORD) tx.insert(schema.users).values({ email: ADMIN_EMAIL || "admin@halvane.test", name: "Store admin", role: "admin", passwordHash: seededHash(ADMIN_PASSWORD) }).run();
+    CATEGORIES.forEach(([slug, name, description, img], sort) => tx.insert(schema.categories).values({ slug, name, description, image: site(img), sort }).run());
+    SERVICES.forEach((s, sort) => tx.insert(schema.services).values({ ...s, sort }).run());
+    tx.insert(schema.staff).values(STAFF).run();
+    POSTS.forEach((p, i) => tx.insert(schema.posts).values({ ...p, image: site(p.image), status: "published", publishedAt: new Date(Date.now() - i * 9 * 864e5) }).run());
+    tx.insert(schema.coupons).values({ code: "WELCOME10", type: "percent", value: 10, minSubtotalCents: 5000 }).run();
+    const cats = tx.select().from(schema.categories).all();
+    // Inserted last to first: the shop lists newest first, so it opens in catalogue order.
+    CATALOG.map((c, n) => [c, n] as const).reverse().forEach(([c, n]) => {
+      const { slug, category, colors, sizes, stock, ...rest } = c;
+      const m = manifest.products.find((p) => p.slug === slug)!;
+      const product = tx.insert(schema.products).values({ ...rest, slug, categoryId: cats.find((x) => x.slug === category)!.id, status: "active" }).returning().get();
+      m.images.forEach((im, sort) => tx.insert(schema.productImages).values({ productId: product.id, url: im.file, alt: im.alt, color: "color" in im ? String(im.color) : "", sort }).run());
+      colors.forEach(([color, colorHex], ci) => sizes.forEach((size, si) => tx.insert(schema.variants).values({
+        productId: product.id, size, color, colorHex, sku: `HV${String(n + 1).padStart(3, "0")}-${ci + 1}-${size}`, stock: stock?.[si] ?? 8,
+      }).run()));
+    });
   });
 }

@@ -18,7 +18,7 @@ export default async function LoginPage() {
         <div className="my-auto w-full max-w-sm py-12">
           <h1 className="display text-4xl">Shop desk</h1>
           <p className="mt-3 mb-8 text-soft">For the people who run Halvane.</p>
-          <LoginForm />
+          {process.env.ADMIN_PASSWORD ? <LoginForm /> : <p>The admin is closed. To open it, set <code>ADMIN_PASSWORD</code> in the environment variables and deploy again.</p>}
         </div>
         <Link href="/" className="self-start text-sm font-medium text-soft underline underline-offset-4 hover:text-ink">Go to the shop</Link>
       </div>

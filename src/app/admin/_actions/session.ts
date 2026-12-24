@@ -2,7 +2,7 @@
 import { db, schema } from "@/db";
 import { endSession, requireStaff, startSession } from "@/lib/auth";
 import { hashPassword, verifyPassword } from "@/lib/password";
-import { eq, lt, sql } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { parse } from "../_lib/form";
@@ -25,8 +25,6 @@ export async function login(_: FormState, fd: FormData): Promise<FormState> {
   const matches = await verifyPassword(password, user?.passwordHash ?? (await (decoy ??= hashPassword(crypto.randomUUID()))));
   if (!user || !matches || user.role === "customer") return fail(WRONG);
   clearAttempts(`login:${email}`);
-  db.delete(schema.sessions).where(lt(schema.sessions.expiresAt, new Date())).run();
-  await endSession();
   await startSession(user.id);
   redirect("/admin");
 }
@@ -50,10 +48,7 @@ export async function changePassword(_: FormState, fd: FormData): Promise<FormSt
   if (!row || !(await verifyPassword(p.data.current, row.hash))) return fail("Password not changed.", { current: "That is not your current password" });
   clearAttempts(`password:${me.id}`);
   const passwordHash = await hashPassword(p.data.next);
-  db.transaction((tx) => {
-    tx.update(schema.users).set({ passwordHash }).where(eq(schema.users.id, me.id)).run();
-    tx.delete(schema.sessions).where(eq(schema.sessions.userId, me.id)).run();
-  });
+  db.update(schema.users).set({ passwordHash }).where(eq(schema.users.id, me.id)).run();
   await startSession(me.id);
   return done("Password changed. Every other device has been logged out.");
 }

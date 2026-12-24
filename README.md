@@ -45,12 +45,31 @@ An online store for a clothing brand, with the software to run it. Customers sho
 | Styling | Tailwind CSS 4, CSS scroll timelines |
 | 3D fitting room | Three.js, React Three Fiber, Drei |
 | Photo try-on | MediaPipe Tasks Vision, running in the browser |
-| Database | SQLite with better-sqlite3 and Drizzle ORM |
+| Data | SQLite in memory with better-sqlite3 and Drizzle ORM, nothing to host |
 | Validation | Zod |
 | Bag and saved pieces | Zustand |
 | Icons and type | Lucide, Jost |
+| Hosting | Vercel |
 
-## Run it
+## Put it on Vercel
+
+1. In Vercel, choose **Add New > Project** and import this repository.
+2. To open the admin, add one environment variable: `ADMIN_PASSWORD`, with a password of your choice.
+3. Press **Deploy**.
+
+There is no database, file storage or other service to connect, and no build setting to change. The photos and films are in this repository.
+
+The admin is at `/admin`. The email is `admin@halvane.test`, unless you set `ADMIN_EMAIL`. Without a password the shop works and the admin stays closed.
+
+## How the data works
+
+This is a showcase, so nothing is stored for good. The server builds the whole shop in memory when it starts, from `src/db/seed`: products, services, articles, and two months of made-up orders and bookings dated around today.
+
+Everything can be tried: placing an order, booking a visit, editing a product. Changes last until the server restarts, then the shop is back as it was. On Vercel that happens by itself after a quiet spell.
+
+To change the shop for good, edit the files in `src/db/seed`, add photos to `public/images` and push.
+
+## Run it on your computer
 
 Needs Node.js 22 or newer.
 
@@ -58,21 +77,16 @@ Needs Node.js 22 or newer.
 git clone https://github.com/Robin239105/Halvane.git
 cd Halvane
 npm install
-npm run setup
 npm run dev
 ```
 
-The shop is at http://localhost:3000 and the admin at http://localhost:3000/admin.
-
-`npm run setup` creates the database, the first products and `.env.local`, which holds the admin email and a random password. Change the password from your menu, top right of the admin. Add staff in Shop > Logins.
+The shop is at http://localhost:3000. For the admin, copy `.env.example` to `.env.local`, set `ADMIN_PASSWORD` and restart.
 
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Starts the site for development |
-| `npm run build` then `npm start` | Builds and runs it for real use |
+| `npm run build` then `npm start` | Builds and runs it as on Vercel |
 | `npm run typecheck` | Checks the types |
-| `npm run activity` | Fills the admin with made-up orders, bookings and messages |
-| `npm run activity clear` | Takes them out again |
 
 ## Where things are
 
@@ -81,25 +95,14 @@ The shop is at http://localhost:3000 and the admin at http://localhost:3000/admi
 | `src/app/(shop)` | Shop pages |
 | `src/app/admin` | Admin pages and actions |
 | `src/components` | Interface parts for the shop, admin and fitting room |
+| `src/db/seed` | Products, services, articles and the made-up orders |
 | `src/db/schema.ts` | The shape of the data |
 | `src/lib` | Prices, bookings, sizing, logins and settings |
-| `scripts` | Setup and starter products |
-
-## Before going live
-
-- Run `npm run activity clear` if you filled the admin. Made-up bookings hold real times and made-up orders count as sales.
-- Set `NEXT_PUBLIC_SITE_URL` to the real https address, then build.
-- Use a Node.js server with a disk that keeps its files. The database is `data/halvane.db` and uploads are in `public/uploads`. Back up both.
-- Set `TZ` to the shop's time zone so booking times are right.
-- Put the site behind a proxy that sets `X-Forwarded-For`. Form limits depend on it.
-- Fill in the address, phone, email and social links in Shop > Shop settings. Empty ones are left out of the site.
-- Have a lawyer check the pages in `src/content/legal.ts`.
-
-Card payments and email are not included. Orders are paid on delivery or at the counter, and customers follow them on the site.
+| `public` | Photos and films |
 
 ## Credits
 
-Films are from Mixkit (Mixkit Stock Video Free License; clips 34404, 3204, 52278, 41491 and 809). Photos are from Unsplash and Pexels; sources and photographers are in `scripts/images.json`. They show other makers' garments, so replace them with photos of your own stock before selling. Jost is under the SIL Open Font License.
+Films are from Mixkit (Mixkit Stock Video Free License; clips 34404, 3204, 52278, 41491 and 809). Photos are from Unsplash and Pexels; sources and photographers are in `src/db/seed/images.json`. They show other makers' garments, so replace them with photos of your own stock before selling. Jost is under the SIL Open Font License.
 
 ## Developer
 

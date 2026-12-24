@@ -14,12 +14,6 @@ export const users = sqliteTable("users", {
   createdAt: createdAt(),
 });
 
-export const sessions = sqliteTable("sessions", {
-  tokenHash: text("token_hash").primaryKey(),
-  userId: integer("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
-  expiresAt: integer("expires_at", { mode: "timestamp" }).notNull(),
-});
-
 export const categories = sqliteTable("categories", {
   id: id(),
   slug: text("slug").notNull().unique(),

@@ -19,7 +19,7 @@ export function UploadButton({ label, multiple, onAdd, describedBy }: { label: s
     setLeft(files.length);
     const problems: string[] = [];
     for (const file of files) {
-      if (file.size > 10 * 1024 * 1024) problems.push(`${file.name}: over 10 MB.`);
+      if (file.size > 4 * 1024 * 1024) problems.push(`${file.name}: over 4 MB.`);
       else {
         const fd = new FormData();
         fd.set("file", file);

@@ -1,1 +1,0 @@
-ALTER TABLE `product_images` ADD `color` text DEFAULT '' NOT NULL;

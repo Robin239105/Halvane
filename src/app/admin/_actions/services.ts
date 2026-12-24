@@ -7,7 +7,6 @@ import { z } from "zod";
 import { parse, refreshShop, zflag, zid, zidOrNew, zimageOrNone, zmoney, zneed, ztext, zwhole } from "../_lib/form";
 import { done, fail, type FormState } from "../_lib/state";
 import { atomic, claimSlug, stop } from "../_lib/tx";
-import { dropUnused } from "../_lib/uploads";
 
 const { services, staff, bookings } = schema;
 
@@ -28,7 +27,6 @@ export async function saveService(_: FormState, fd: FormData): Promise<FormState
     return old?.image;
   });
   if (r.problem) return r.problem;
-  await dropUnused([r.value]);
   refreshShop();
   return done("Service saved.", "/admin/services");
 }
@@ -51,7 +49,6 @@ export async function deleteService(_: FormState, fd: FormData): Promise<FormSta
     return tx.delete(services).where(eq(services.id, p.data.id)).returning().get()?.image;
   });
   if (r.problem) return r.problem;
-  await dropUnused([r.value]);
   refreshShop();
   return done("Service deleted.", "/admin/services");
 }

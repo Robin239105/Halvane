@@ -14,7 +14,6 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
-export const revalidate = 300;
 
 /** The films set the pace and the page keeps it: every section moves in its own way as you scroll, and none repeats another. The motion is in globals.css. */
 const heading = "display text-[clamp(2.4rem,4.8vw,4.8rem)]", more = "font-medium underline underline-offset-4 hover:text-lacquer";

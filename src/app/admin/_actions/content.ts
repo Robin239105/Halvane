@@ -6,7 +6,6 @@ import { z } from "zod";
 import { parse, refreshShop, zdate, zflag, zid, zidOrNew, zimageOrNone, zmoney, zmoneyOrNone, zneed, ztext } from "../_lib/form";
 import { done, fail, type FormState } from "../_lib/state";
 import { atomic, claimSlug, stop } from "../_lib/tx";
-import { dropUnused } from "../_lib/uploads";
 
 const { posts, reviews, messages, coupons, subscribers } = schema;
 const justId = z.object({ id: zid });
@@ -25,7 +24,6 @@ export async function savePost(_: FormState, fd: FormData): Promise<FormState> {
     return { saved, image: old?.image };
   });
   if (r.problem) return r.problem;
-  await dropUnused([r.value.image]);
   refreshShop();
   return done(v.status === "published" ? "Article published." : "Draft saved.", id ? undefined : `/admin/journal/${r.value.saved}`);
 }
@@ -35,7 +33,6 @@ export async function deletePost(_: FormState, fd: FormData): Promise<FormState>
   const p = parse(justId, fd);
   if (p.error) return p.error;
   const old = db.delete(posts).where(eq(posts.id, p.data.id)).returning().get();
-  await dropUnused([old?.image]);
   refreshShop();
   return done("Article deleted.", "/admin/journal");
 }

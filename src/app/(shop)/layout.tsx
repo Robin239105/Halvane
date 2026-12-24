@@ -5,6 +5,9 @@ import { JsonLd, siteUrl } from "@/components/site/seo";
 import { getMenu } from "@/lib/menu";
 import { getSettings } from "@/lib/settings";
 
+/** Never saved ahead: on Vercel saved pages run in a process of their own, and would not see what was changed in the admin. */
+export const dynamic = "force-dynamic";
+
 export default function ShopLayout({ children }: { children: React.ReactNode }) {
   const s = getSettings();
   const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];

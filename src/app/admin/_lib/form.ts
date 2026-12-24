@@ -39,7 +39,7 @@ export const zmoney = amount.transform(cents);
 export const zmoneyOrNone = z.union([z.string().trim().length(0).transform(() => null), zmoney], { error: "Enter an amount like 49 or 49.50" });
 export const zdate = z.iso.date("Choose a date");
 /** Only files this site serves itself. */
-export const zimage = z.string().max(300).regex(/^\/(uploads|images)\/[\w-]+(?:\/[\w-]+)*\.(webp|avif|jpe?g|png)$/i, "Upload the image again");
+export const zimage = z.string().max(1_500_000).regex(/^(\/images\/[\w/-]+\.(webp|avif|jpe?g|png)|data:image\/webp;base64,[A-Za-z0-9+/]+={0,2})$/, "Upload the image again");
 export const zimageOrNone = z.union([z.literal(""), zimage], { error: "Upload the image again" });
 export const zjson = <T extends z.ZodType>(inner: T) =>
   z.string().max(500_000).transform((s, ctx) => {
